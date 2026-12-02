@@ -4,6 +4,9 @@
 
 <h1 align="center">Than Quảng Ninh (1956 – 2021)</h1>
 <p align="center"><strong>Bách khoa toàn thư &amp; Bảo tàng số Vùng Mỏ</strong></p>
+<p align="center">
+  🌐 <strong>Trang web công khai:</strong> <a href="https://than-quang-ninh-in-our-hearts.vercel.app">https://than-quang-ninh-in-our-hearts.vercel.app</a>
+</p>
 
 ---
 

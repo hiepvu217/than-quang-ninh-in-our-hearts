@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "2019-VL1-Eut5XMx5",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 1",
+    "date": "2019-02-23",
+    "date_display": "23/02/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 0,
+    "score_opp": 5,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 30,
+        "extra_minute": null,
+        "minute_display": "30'",
+        "type": "goal",
+        "player_name": "Pape Omar Faye",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 41,
+        "extra_minute": null,
+        "minute_display": "41'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 78,
+        "extra_minute": null,
+        "minute_display": "78'",
+        "type": "goal",
+        "player_name": "Đỗ Hùng Dũng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 83,
+        "extra_minute": null,
+        "minute_display": "83'",
+        "type": "goal",
+        "player_name": "Samson Olaleye",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 88,
+        "extra_minute": null,
+        "minute_display": "88'",
+        "type": "goal",
+        "player_name": "Ganiyu Oseni",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=Eut5XMx5",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-SGZNQkIn",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 2",
+    "date": "2019-03-02",
+    "date_display": "02/03/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sông Lam Nghệ An",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/song-lam-nghe-an-UBWx5muP/than-quang-ninh-SfHU1dkt/?mid=SGZNQkIn",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-SdiuLonO",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 3",
+    "date": "2019-03-06",
+    "date_display": "06/03/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Thanh Hóa",
+    "score_tqn": 3,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 37,
+        "extra_minute": null,
+        "minute_display": "37'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 39,
+        "extra_minute": null,
+        "minute_display": "39'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 87,
+        "extra_minute": null,
+        "minute_display": "87'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/thanh-hoa-b5Rh9ait/?mid=SdiuLonO",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-EmQcwT1h",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 4",
+    "date": "2019-04-05",
+    "date_display": "05/04/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Quảng Nam",
+    "score_tqn": 1,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 54,
+        "extra_minute": null,
+        "minute_display": "54'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/quang-nam-4tCene93/than-quang-ninh-SfHU1dkt/?mid=EmQcwT1h",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-zHguj6ob",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 5",
+    "date": "2019-04-13",
+    "date_display": "13/04/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 2,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 23,
+        "extra_minute": null,
+        "minute_display": "23'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Toàn",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 26,
+        "extra_minute": null,
+        "minute_display": "26'",
+        "type": "goal",
+        "player_name": "Triệu Việt Hưng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 67,
+        "extra_minute": null,
+        "minute_display": "67'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Toàn",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 69,
+        "extra_minute": null,
+        "minute_display": "69'",
+        "type": "goal",
+        "player_name": "Yao Hermann Kouassi",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 71,
+        "extra_minute": null,
+        "minute_display": "71'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": null,
+        "minute_display": "90'",
+        "type": "red_card",
+        "player_name": "Neven Lastro",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=zHguj6ob",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-EVWRt28p",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 6",
+    "date": "2019-04-20",
+    "date_display": "20/04/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sài Gòn FC",
+    "score_tqn": 3,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 9,
+        "extra_minute": null,
+        "minute_display": "9'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 29,
+        "extra_minute": null,
+        "minute_display": "29'",
+        "type": "goal",
+        "player_name": "Yao Hermann Kouassi",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "red_card",
+        "player_name": "Da Sylva D.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/sai-gon-fc-Or0nwR8g/than-quang-ninh-SfHU1dkt/?mid=EVWRt28p",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-lloAguhj",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 7",
+    "date": "2019-04-28",
+    "date_display": "28/04/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sanna Khánh Hòa BVN",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 45,
+        "extra_minute": 1,
+        "minute_display": "45+1'",
+        "type": "penalty",
+        "player_name": "Youssouf Touré",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 67,
+        "extra_minute": null,
+        "minute_display": "67'",
+        "type": "goal",
+        "player_name": "Yao Hermann Kouassi",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 81,
+        "extra_minute": null,
+        "minute_display": "81'",
+        "type": "red_card",
+        "player_name": "Youssouf Touré",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/khanh-hoa-Myp07Vu0/than-quang-ninh-SfHU1dkt/?mid=lloAguhj",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-6cZXeYDl",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 8",
+    "date": "2019-05-05",
+    "date_display": "05/05/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 8,
+        "extra_minute": null,
+        "minute_display": "8'",
+        "type": "goal",
+        "player_name": "Hoàng Minh Tâm",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=6cZXeYDl",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-zwRlhjDD",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 9",
+    "date": "2019-05-11",
+    "date_display": "11/05/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Nam Định",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 44,
+        "extra_minute": null,
+        "minute_display": "44'",
+        "type": "goal",
+        "player_name": "Yao Hermann Kouassi",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 74,
+        "extra_minute": null,
+        "minute_display": "74'",
+        "type": "penalty",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/nam-dinh-riY859AC/than-quang-ninh-SfHU1dkt/?mid=zwRlhjDD",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-2PlC9irl",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 10",
+    "date": "2019-05-17",
+    "date_display": "17/05/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "CLB TP. Hồ Chí Minh",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 11,
+        "extra_minute": null,
+        "minute_display": "11'",
+        "type": "goal",
+        "player_name": "Joel",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 35,
+        "extra_minute": null,
+        "minute_display": "35'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 2,
+        "minute_display": "90+2'",
+        "type": "goal",
+        "player_name": "Ngô Hoàng Thịnh",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/ho-chi-minh-AgIq9iBm/than-quang-ninh-SfHU1dkt/?mid=2PlC9irl",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-GhSISWlQ",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 11",
+    "date": "2019-05-24",
+    "date_display": "24/05/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 42,
+        "extra_minute": null,
+        "minute_display": "42'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 65,
+        "extra_minute": null,
+        "minute_display": "65'",
+        "type": "goal",
+        "player_name": "Neven Lastro",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=GhSISWlQ",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-AXYTJdNh",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 12",
+    "date": "2019-05-30",
+    "date_display": "30/05/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Viettel",
+    "score_tqn": 3,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 5,
+        "extra_minute": null,
+        "minute_display": "5'",
+        "type": "goal",
+        "player_name": "Nguyễn Đức Chiến",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 27,
+        "extra_minute": null,
+        "minute_display": "27'",
+        "type": "goal",
+        "player_name": "Joao Paulo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 28,
+        "extra_minute": null,
+        "minute_display": "28'",
+        "type": "goal",
+        "player_name": "Yao Hermann Kouassi",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 50,
+        "extra_minute": null,
+        "minute_display": "50'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 60,
+        "extra_minute": null,
+        "minute_display": "60'",
+        "type": "goal",
+        "player_name": "Joao Paulo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 1,
+        "minute_display": "90+1'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/viettel-Gb6wjV0S/?mid=AXYTJdNh",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-lvMeYexn",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 13",
+    "date": "2019-06-16",
+    "date_display": "16/06/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hải Phòng",
+    "score_tqn": 4,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 8,
+        "extra_minute": null,
+        "minute_display": "8'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 57,
+        "extra_minute": null,
+        "minute_display": "57'",
+        "type": "penalty",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 82,
+        "extra_minute": null,
+        "minute_display": "82'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 85,
+        "extra_minute": null,
+        "minute_display": "85'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": null,
+        "minute_display": "90'",
+        "type": "goal",
+        "player_name": "Phạm Hoài Dương",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "goal",
+        "player_name": "Nguyễn Viết Nguyên",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hai-phong-W2JuAXes/than-quang-ninh-SfHU1dkt/?mid=lvMeYexn",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-0YHJFAYN",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 14",
+    "date": "2019-07-08",
+    "date_display": "08/07/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sài Gòn FC",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 8,
+        "extra_minute": null,
+        "minute_display": "8'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 42,
+        "extra_minute": null,
+        "minute_display": "42'",
+        "type": "goal",
+        "player_name": "Geoffrey Kizito",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 81,
+        "extra_minute": null,
+        "minute_display": "81'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 85,
+        "extra_minute": null,
+        "minute_display": "85'",
+        "type": "goal",
+        "player_name": "Geoffrey Kizito",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/sai-gon-fc-Or0nwR8g/than-quang-ninh-SfHU1dkt/?mid=0YHJFAYN",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-KxkpWVI4",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 15",
+    "date": "2019-07-13",
+    "date_display": "13/07/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 3,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 11,
+        "extra_minute": null,
+        "minute_display": "11'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 18,
+        "extra_minute": null,
+        "minute_display": "18'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 75,
+        "extra_minute": null,
+        "minute_display": "75'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=KxkpWVI4",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-6oPPB1Xk",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 16",
+    "date": "2019-07-17",
+    "date_display": "17/07/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Viettel",
+    "score_tqn": 1,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 60,
+        "extra_minute": null,
+        "minute_display": "60'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/viettel-Gb6wjV0S/?mid=6oPPB1Xk",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-Yc4OW29F",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 17",
+    "date": "2019-07-21",
+    "date_display": "21/07/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hải Phòng",
+    "score_tqn": 2,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 38,
+        "extra_minute": null,
+        "minute_display": "38'",
+        "type": "goal",
+        "player_name": "Doãn Ngọc Tân",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 45,
+        "extra_minute": 2,
+        "minute_display": "45+2'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 49,
+        "extra_minute": null,
+        "minute_display": "49'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 69,
+        "extra_minute": null,
+        "minute_display": "69'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 84,
+        "extra_minute": null,
+        "minute_display": "84'",
+        "type": "goal",
+        "player_name": "Hoàng Vissai",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 4,
+        "minute_display": "90+4'",
+        "type": "red_card",
+        "player_name": "Dương Thanh Hào",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hai-phong-W2JuAXes/than-quang-ninh-SfHU1dkt/?mid=Yc4OW29F",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-KAQZxvWl",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 18",
+    "date": "2019-07-28",
+    "date_display": "28/07/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sanna Khánh Hòa BVN",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 11,
+        "extra_minute": null,
+        "minute_display": "11'",
+        "type": "penalty",
+        "player_name": "Yao Hermann Kouassi",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 20,
+        "extra_minute": null,
+        "minute_display": "20'",
+        "type": "goal",
+        "player_name": "Nguyễn Tấn Điền",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 66,
+        "extra_minute": null,
+        "minute_display": "66'",
+        "type": "red_card",
+        "player_name": "Đào Nhật Minh",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/khanh-hoa-Myp07Vu0/than-quang-ninh-SfHU1dkt/?mid=KAQZxvWl",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-zH3r06IG",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 19",
+    "date": "2019-08-04",
+    "date_display": "04/08/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 48,
+        "extra_minute": null,
+        "minute_display": "48'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 50,
+        "extra_minute": null,
+        "minute_display": "50'",
+        "type": "goal",
+        "player_name": "Đỗ Merlo",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=zH3r06IG",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-GUy5H7mi",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 20",
+    "date": "2019-08-10",
+    "date_display": "10/08/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Nam Định",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/nam-dinh-riY859AC/than-quang-ninh-SfHU1dkt/?mid=GUy5H7mi",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-tI8d7NPq",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 21",
+    "date": "2019-08-17",
+    "date_display": "17/08/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "CLB TP. Hồ Chí Minh",
+    "score_tqn": 1,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 6,
+        "extra_minute": null,
+        "minute_display": "6'",
+        "type": "penalty",
+        "player_name": "Mansaray V.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 16,
+        "extra_minute": null,
+        "minute_display": "16'",
+        "type": "goal",
+        "player_name": "Vũ Quang Nam",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 35,
+        "extra_minute": null,
+        "minute_display": "35'",
+        "type": "goal",
+        "player_name": "Nguyễn Xuân Hùng",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 36,
+        "extra_minute": null,
+        "minute_display": "36'",
+        "type": "goal",
+        "player_name": "Mansaray V.",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/ho-chi-minh-AgIq9iBm/than-quang-ninh-SfHU1dkt/?mid=tI8d7NPq",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-fk8Xeapr",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 22",
+    "date": "2019-08-24",
+    "date_display": "24/08/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 88,
+        "extra_minute": null,
+        "minute_display": "88'",
+        "type": "goal",
+        "player_name": "Nguyễn Trần Việt Cường",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=fk8Xeapr",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-G4dtfwFf",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 23",
+    "date": "2019-09-15",
+    "date_display": "15/09/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Thanh Hóa",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 3,
+        "extra_minute": null,
+        "minute_display": "3'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 46,
+        "extra_minute": null,
+        "minute_display": "46'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 89,
+        "extra_minute": null,
+        "minute_display": "89'",
+        "type": "goal",
+        "player_name": "Nguyễn Trọng Hùng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 6,
+        "minute_display": "90+6'",
+        "type": "goal",
+        "player_name": "Yao Hermann Kouassi",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/thanh-hoa-b5Rh9ait/?mid=G4dtfwFf",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-GOOR5zE6",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 24",
+    "date": "2019-09-20",
+    "date_display": "20/09/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Quảng Nam",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 9,
+        "extra_minute": null,
+        "minute_display": "9'",
+        "type": "goal",
+        "player_name": "Đinh Thanh Trung",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 74,
+        "extra_minute": null,
+        "minute_display": "74'",
+        "type": "goal",
+        "player_name": "Trịnh Hoa Hùng",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/quang-nam-4tCene93/than-quang-ninh-SfHU1dkt/?mid=GOOR5zE6",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-Qg6IScLJ",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 25",
+    "date": "2019-10-19",
+    "date_display": "19/10/2019",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sông Lam Nghệ An",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/song-lam-nghe-an-UBWx5muP/than-quang-ninh-SfHU1dkt/?mid=Qg6IScLJ",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-VL1-Y9x9ZPkq",
+    "season": 2019,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 26",
+    "date": "2019-10-23",
+    "date_display": "23/10/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 4,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 25,
+        "extra_minute": null,
+        "minute_display": "25'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "goal",
+        "player_name": "Ngân Văn Đại",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 62,
+        "extra_minute": null,
+        "minute_display": "62'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 73,
+        "extra_minute": null,
+        "minute_display": "73'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 86,
+        "extra_minute": null,
+        "minute_display": "86'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 2,
+        "minute_display": "90+2'",
+        "type": "goal",
+        "player_name": "Pape Omar Faye",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=Y9x9ZPkq",
+      "last_checked": "2026-12-02"
+    }
+  }
+]

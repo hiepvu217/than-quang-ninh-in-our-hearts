@@ -1,0 +1,28 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+.vercel/
+
+# Environment & Logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw scraping caches & legacy root scratch scripts
+/fetch_tqn_vleague1.py
+/scrape_tqn_flashscore.py
+/scrape_tqn_tm.py
+/tqn_vleague1_all.json
+/scripts/raw_*.json
+/scripts/wiki_*.txt
+/scripts/photo_audit_results.json

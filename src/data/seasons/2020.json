@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "2020-VL1-jcLfUET8",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 1",
+    "date": "2020-03-06",
+    "date_display": "06/03/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 56,
+        "extra_minute": null,
+        "minute_display": "56'",
+        "type": "goal",
+        "player_name": "Châu Ngọc Quang",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=jcLfUET8",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-fyLze4P0",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 2",
+    "date": "2020-03-15",
+    "date_display": "15/03/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 9,
+        "extra_minute": null,
+        "minute_display": "9'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 58,
+        "extra_minute": null,
+        "minute_display": "58'",
+        "type": "goal",
+        "player_name": "Kebe P.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 84,
+        "extra_minute": null,
+        "minute_display": "84'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=fyLze4P0",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-0Es2BP9s",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 3",
+    "date": "2020-06-06",
+    "date_display": "06/06/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hồng Lĩnh Hà Tĩnh",
+    "score_tqn": 0,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 27,
+        "extra_minute": null,
+        "minute_display": "27'",
+        "type": "goal",
+        "player_name": "Bruno Henrique",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 66,
+        "extra_minute": null,
+        "minute_display": "66'",
+        "type": "goal",
+        "player_name": "Mansaray V.",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hong-linh-ha-tinh-jBPHGr0j/than-quang-ninh-SfHU1dkt/?mid=0Es2BP9s",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-ADjlNM8g",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 4",
+    "date": "2020-06-11",
+    "date_display": "11/06/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Viettel",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 33,
+        "extra_minute": null,
+        "minute_display": "33'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 81,
+        "extra_minute": null,
+        "minute_display": "81'",
+        "type": "goal",
+        "player_name": "Hồ Khắc Ngọc",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/viettel-Gb6wjV0S/?mid=ADjlNM8g",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-4YbGQeFo",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 5",
+    "date": "2020-06-17",
+    "date_display": "17/06/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hải Phòng",
+    "score_tqn": 1,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 68,
+        "extra_minute": null,
+        "minute_display": "68'",
+        "type": "own_goal",
+        "player_name": "Adriano Schmidt",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hai-phong-W2JuAXes/than-quang-ninh-SfHU1dkt/?mid=4YbGQeFo",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-Wb9zMXTG",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 6",
+    "date": "2020-06-24",
+    "date_display": "24/06/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Quảng Nam",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 6,
+        "extra_minute": null,
+        "minute_display": "6'",
+        "type": "goal",
+        "player_name": "Nguyễn Hai Long",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 63,
+        "extra_minute": null,
+        "minute_display": "63'",
+        "type": "penalty",
+        "player_name": "Andre Fagan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "penalty",
+        "player_name": "Andre Fagan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 86,
+        "extra_minute": null,
+        "minute_display": "86'",
+        "type": "goal",
+        "player_name": "Trịnh Duy Long",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "red_card",
+        "player_name": "Nguyễn Hồng Sơn",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/quang-nam-4tCene93/than-quang-ninh-SfHU1dkt/?mid=Wb9zMXTG",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-OdlFEkMj",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 7",
+    "date": "2020-06-30",
+    "date_display": "30/06/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Thanh Hóa",
+    "score_tqn": 0,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 54,
+        "extra_minute": null,
+        "minute_display": "54'",
+        "type": "goal",
+        "player_name": "Hoàng Đình Tùng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 61,
+        "extra_minute": null,
+        "minute_display": "61'",
+        "type": "goal",
+        "player_name": "Samson Olaleye",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/thanh-hoa-b5Rh9ait/?mid=OdlFEkMj",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-23ysTlyp",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 8",
+    "date": "2020-07-06",
+    "date_display": "06/07/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Nam Định",
+    "score_tqn": 3,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 9,
+        "extra_minute": null,
+        "minute_display": "9'",
+        "type": "goal",
+        "player_name": "Đỗ Merlo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 11,
+        "extra_minute": null,
+        "minute_display": "11'",
+        "type": "goal",
+        "player_name": "Andre Fagan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 20,
+        "extra_minute": null,
+        "minute_display": "20'",
+        "type": "goal",
+        "player_name": "Nguyễn Hai Long",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 26,
+        "extra_minute": null,
+        "minute_display": "26'",
+        "type": "penalty",
+        "player_name": "Rafaelson",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 5,
+        "minute_display": "90+5'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/nam-dinh-riY859AC/than-quang-ninh-SfHU1dkt/?mid=23ysTlyp",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-Wd4Svnzd",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 9",
+    "date": "2020-07-11",
+    "date_display": "11/07/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "CLB TP. Hồ Chí Minh",
+    "score_tqn": 0,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 4,
+        "extra_minute": null,
+        "minute_display": "4'",
+        "type": "goal",
+        "player_name": "Nguyễn Công Phượng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 24,
+        "extra_minute": null,
+        "minute_display": "24'",
+        "type": "goal",
+        "player_name": "Balde A.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 50,
+        "extra_minute": null,
+        "minute_display": "50'",
+        "type": "goal",
+        "player_name": "Ngô Viết Phú",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/ho-chi-minh-AgIq9iBm/than-quang-ninh-SfHU1dkt/?mid=Wd4Svnzd",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-KIpN0TdF",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 10",
+    "date": "2020-07-18",
+    "date_display": "18/07/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 40,
+        "extra_minute": null,
+        "minute_display": "40'",
+        "type": "goal",
+        "player_name": "Andre Fagan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 47,
+        "extra_minute": null,
+        "minute_display": "47'",
+        "type": "goal",
+        "player_name": "Andre Fagan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 5,
+        "minute_display": "90+5'",
+        "type": "goal",
+        "player_name": "A Mít",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=KIpN0TdF",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-hANUdKes",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 11",
+    "date": "2020-07-24",
+    "date_display": "24/07/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sông Lam Nghệ An",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 45,
+        "extra_minute": 1,
+        "minute_display": "45+1'",
+        "type": "goal",
+        "player_name": "Neven Lastro",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 81,
+        "extra_minute": null,
+        "minute_display": "81'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/song-lam-nghe-an-UBWx5muP/than-quang-ninh-SfHU1dkt/?mid=hANUdKes",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-0zRxebQg",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 12",
+    "date": "2020-09-26",
+    "date_display": "26/09/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 38,
+        "extra_minute": null,
+        "minute_display": "38'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 44,
+        "extra_minute": null,
+        "minute_display": "44'",
+        "type": "own_goal",
+        "player_name": "Nguyễn Thanh Long",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 62,
+        "extra_minute": null,
+        "minute_display": "62'",
+        "type": "goal",
+        "player_name": "Rabo A.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 67,
+        "extra_minute": null,
+        "minute_display": "67'",
+        "type": "goal",
+        "player_name": "Tô Văn Vũ",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=0zRxebQg",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-0A7Ej4j5",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 13",
+    "date": "2020-10-01",
+    "date_display": "01/10/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sài Gòn FC",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/sai-gon-fc-Or0nwR8g/than-quang-ninh-SfHU1dkt/?mid=0A7Ej4j5",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-juEq2TEN",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "Nhóm Championship",
+    "round": "GĐ2 - Vòng 1",
+    "date": "2020-10-10",
+    "date_display": "10/10/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 3,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 39,
+        "extra_minute": null,
+        "minute_display": "39'",
+        "type": "goal",
+        "player_name": "Claudecir",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 1,
+        "minute_display": "90+1'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=juEq2TEN",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-IRy7JUqb",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "Nhóm Championship",
+    "round": "GĐ2 - Vòng 2",
+    "date": "2020-10-15",
+    "date_display": "15/10/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hồng Lĩnh Hà Tĩnh",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 18,
+        "extra_minute": null,
+        "minute_display": "18'",
+        "type": "goal",
+        "player_name": "Claudecir",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 61,
+        "extra_minute": null,
+        "minute_display": "61'",
+        "type": "goal",
+        "player_name": "Bruno Henrique",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hong-linh-ha-tinh-jBPHGr0j/than-quang-ninh-SfHU1dkt/?mid=IRy7JUqb",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-4rvJGSTG",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "Nhóm Championship",
+    "round": "GĐ2 - Vòng 3",
+    "date": "2020-10-20",
+    "date_display": "20/10/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 21,
+        "extra_minute": null,
+        "minute_display": "21'",
+        "type": "goal",
+        "player_name": "Claudecir",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 59,
+        "extra_minute": null,
+        "minute_display": "59'",
+        "type": "penalty",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 64,
+        "extra_minute": null,
+        "minute_display": "64'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 76,
+        "extra_minute": null,
+        "minute_display": "76'",
+        "type": "goal",
+        "player_name": "Hoàng A",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=4rvJGSTG",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-QcSRE6bT",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "Nhóm Championship",
+    "round": "GĐ2 - Vòng 4",
+    "date": "2020-10-24",
+    "date_display": "24/10/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "CLB TP. Hồ Chí Minh",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 24,
+        "extra_minute": null,
+        "minute_display": "24'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 37,
+        "extra_minute": null,
+        "minute_display": "37'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 63,
+        "extra_minute": null,
+        "minute_display": "63'",
+        "type": "goal",
+        "player_name": "Ortiz J.",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/ho-chi-minh-AgIq9iBm/than-quang-ninh-SfHU1dkt/?mid=QcSRE6bT",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-judpXmEc",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "Nhóm Championship",
+    "round": "GĐ2 - Vòng 5",
+    "date": "2020-10-29",
+    "date_display": "29/10/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sài Gòn FC",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 10,
+        "extra_minute": null,
+        "minute_display": "10'",
+        "type": "goal",
+        "player_name": "Pedro Paulo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 57,
+        "extra_minute": null,
+        "minute_display": "57'",
+        "type": "goal",
+        "player_name": "Pedro Paulo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 67,
+        "extra_minute": null,
+        "minute_display": "67'",
+        "type": "goal",
+        "player_name": "Trịnh Hoa Hùng",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/sai-gon-fc-Or0nwR8g/than-quang-ninh-SfHU1dkt/?mid=judpXmEc",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-Esm5SPSS",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "Nhóm Championship",
+    "round": "GĐ2 - Vòng 6",
+    "date": "2020-11-03",
+    "date_display": "03/11/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Viettel",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 38,
+        "extra_minute": null,
+        "minute_display": "38'",
+        "type": "goal",
+        "player_name": "Caique",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/viettel-Gb6wjV0S/?mid=Esm5SPSS",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-VL1-pGzNp7rc",
+    "season": 2020,
+    "competition": "V.League 1",
+    "stage": "Nhóm Championship",
+    "round": "GĐ2 - Vòng 7",
+    "date": "2020-11-08",
+    "date_display": "08/11/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 0,
+    "score_opp": 4,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 12,
+        "extra_minute": null,
+        "minute_display": "12'",
+        "type": "goal",
+        "player_name": "Nguyễn Quang Hải",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 42,
+        "extra_minute": null,
+        "minute_display": "42'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 78,
+        "extra_minute": null,
+        "minute_display": "78'",
+        "type": "goal",
+        "player_name": "Gordon R.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 82,
+        "extra_minute": null,
+        "minute_display": "82'",
+        "type": "goal",
+        "player_name": "Gordon R.",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=pGzNp7rc",
+      "last_checked": "2026-12-02"
+    }
+  }
+]

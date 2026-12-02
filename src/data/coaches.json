@@ -1,0 +1,487 @@
+[
+  {
+    "id": "phan-thanh-hung",
+    "full_name": "Phan Thanh Hùng",
+    "nationality": "Việt Nam",
+    "birth_date": "1960-07-30",
+    "birth_year": 1960,
+    "tenure_start": "2016-03-16",
+    "tenure_end": "2020-12-16",
+    "role": "HLV trưởng",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Phan_Thanh_Hung.png?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bio_note": "Kiến trúc sư trưởng của kỷ nguyên vàng bóng đá Quảng Ninh. Dẫn dắt CLB giành cú đúp lịch sử Cúp Quốc gia & Siêu Cúp 2016, HCĐ V.League 1 2019 và 2 lần dự AFC Cup (2017, 2020).",
+    "honors": [
+      "Vô địch Cúp Quốc gia 2016",
+      "Vô địch Siêu Cúp Quốc gia 2016",
+      "Huy chương Đồng V.League 1 2019",
+      "Top 4 V.League 1 (2016, 2017, 2020)",
+      "Tham dự AFC Cup 2017 & 2020"
+    ],
+    "stats_scope_note": "Thống kê đầy đủ 144 trận chính thức (120 V.League 1, 16 Cúp Quốc gia, 1 Siêu Cúp Quốc gia, 7 AFC Cup).",
+    "missing_data_notes": [],
+    "seasons_stats": [
+      {
+        "season": 2016,
+        "competition": "V.League 1",
+        "matches_managed": 22,
+        "wins": 12,
+        "draws": 4,
+        "losses": 6,
+        "win_rate": 54.5,
+        "goals_for": 35,
+        "goals_against": 25
+      },
+      {
+        "season": 2016,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 8,
+        "wins": 3,
+        "draws": 5,
+        "losses": 0,
+        "win_rate": 37.5,
+        "goals_for": 14,
+        "goals_against": 9
+      },
+      {
+        "season": 2016,
+        "competition": "Siêu Cúp Quốc gia",
+        "matches_managed": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 100.0,
+        "goals_for": 3,
+        "goals_against": 3
+      },
+      {
+        "season": 2017,
+        "competition": "V.League 1",
+        "matches_managed": 26,
+        "wins": 12,
+        "draws": 7,
+        "losses": 7,
+        "win_rate": 46.2,
+        "goals_for": 42,
+        "goals_against": 34
+      },
+      {
+        "season": 2017,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 3,
+        "wins": 1,
+        "draws": 1,
+        "losses": 1,
+        "win_rate": 33.3,
+        "goals_for": 3,
+        "goals_against": 4
+      },
+      {
+        "season": 2017,
+        "competition": "AFC Cup",
+        "matches_managed": 4,
+        "wins": 1,
+        "draws": 1,
+        "losses": 2,
+        "win_rate": 25.0,
+        "goals_for": 10,
+        "goals_against": 9
+      },
+      {
+        "season": 2018,
+        "competition": "V.League 1",
+        "matches_managed": 26,
+        "wins": 9,
+        "draws": 8,
+        "losses": 9,
+        "win_rate": 34.6,
+        "goals_for": 40,
+        "goals_against": 39
+      },
+      {
+        "season": 2018,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "goals_for": 0,
+        "goals_against": 5
+      },
+      {
+        "season": 2019,
+        "competition": "V.League 1",
+        "matches_managed": 26,
+        "wins": 10,
+        "draws": 9,
+        "losses": 7,
+        "win_rate": 38.5,
+        "goals_for": 41,
+        "goals_against": 33
+      },
+      {
+        "season": 2019,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "goals_for": 2,
+        "goals_against": 2
+      },
+      {
+        "season": 2020,
+        "competition": "V.League 1",
+        "matches_managed": 20,
+        "wins": 9,
+        "draws": 4,
+        "losses": 7,
+        "win_rate": 45.0,
+        "goals_for": 27,
+        "goals_against": 26
+      },
+      {
+        "season": 2020,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 3,
+        "wins": 2,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 66.7,
+        "goals_for": 6,
+        "goals_against": 6
+      },
+      {
+        "season": 2020,
+        "competition": "AFC Cup",
+        "matches_managed": 3,
+        "wins": 1,
+        "draws": 1,
+        "losses": 1,
+        "win_rate": 33.3,
+        "goals_for": 7,
+        "goals_against": 7
+      }
+    ],
+    "matches_managed": 144,
+    "wins": 61,
+    "draws": 40,
+    "losses": 43,
+    "win_rate": 42.4,
+    "goals_for": 230,
+    "goals_against": 202,
+    "source": {
+      "verified": true,
+      "source_name": "Transfermarkt, Wikipedia & Flashscore.vn",
+      "source_url": "https://www.transfermarkt.com/than-quang-ninh-fc/mitarbeiterhistorie/verein/36046"
+    }
+  },
+  {
+    "id": "dinh-cao-nghia",
+    "full_name": "Đinh Cao Nghĩa",
+    "nationality": "Việt Nam",
+    "birth_date": null,
+    "birth_year": 1959,
+    "tenure_start": "2005",
+    "tenure_end": "2015-07-12",
+    "role": "HLV trưởng",
+    "photo_url": null,
+    "bio_note": "Người con đất Mỏ gắn bó hơn một thập kỷ trên ghế nóng, trực tiếp đưa Than Quảng Ninh từ Giải Hạng Nhì (2005) lên Hạng Nhất (2006), Á quân Hạng Nhất 2010 & 2013 và bước lên V.League 1 năm 2014.",
+    "honors": [
+      "Á quân Giải Hạng Nhì 2006 (Thăng hạng Nhất)",
+      "Á quân Giải Hạng Nhất 2010",
+      "Á quân Giải Hạng Nhất 2013 (Thăng hạng V.League 1)",
+      "Hạng 6 V.League 1 2014"
+    ],
+    "stats_scope_note": "Thống kê 186 trận chính thức giai đoạn 2008 – 12/07/2015 (140 V.League 2, 38 V.League 1, 8 Cúp Quốc gia).",
+    "missing_data_notes": [
+      "Giai đoạn 2005–2007 (Hạng Nhì 2005–2006, Hạng Nhất 2007) và trận Play-off 2010 chưa có dữ liệu trận đấu số hóa trên Flashscore.vn.",
+      "Chỉ xác thực được năm sinh 1959 (Báo Quảng Ninh / VFF), chưa rõ ngày/tháng sinh.",
+      "Chưa có ảnh chân dung bản quyền xác thực trên Wikipedia/VPF/Transfermarkt."
+    ],
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "matches_managed": 26,
+        "wins": 10,
+        "draws": 6,
+        "losses": 10,
+        "win_rate": 38.5,
+        "goals_for": 34,
+        "goals_against": 32
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "matches_managed": 24,
+        "wins": 7,
+        "draws": 9,
+        "losses": 8,
+        "win_rate": 29.2,
+        "goals_for": 33,
+        "goals_against": 30
+      },
+      {
+        "season": 2010,
+        "competition": "V.League 2",
+        "matches_managed": 24,
+        "wins": 12,
+        "draws": 7,
+        "losses": 5,
+        "win_rate": 50.0,
+        "goals_for": 38,
+        "goals_against": 27
+      },
+      {
+        "season": 2011,
+        "competition": "V.League 2",
+        "matches_managed": 27,
+        "wins": 12,
+        "draws": 9,
+        "losses": 6,
+        "win_rate": 44.4,
+        "goals_for": 48,
+        "goals_against": 37
+      },
+      {
+        "season": 2011,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 3,
+        "wins": 1,
+        "draws": 0,
+        "losses": 2,
+        "win_rate": 33.3,
+        "goals_for": 3,
+        "goals_against": 4
+      },
+      {
+        "season": 2012,
+        "competition": "V.League 2",
+        "matches_managed": 25,
+        "wins": 9,
+        "draws": 9,
+        "losses": 7,
+        "win_rate": 36.0,
+        "goals_for": 34,
+        "goals_against": 28
+      },
+      {
+        "season": 2013,
+        "competition": "V.League 2",
+        "matches_managed": 14,
+        "wins": 7,
+        "draws": 4,
+        "losses": 3,
+        "win_rate": 50.0,
+        "goals_for": 24,
+        "goals_against": 17
+      },
+      {
+        "season": 2013,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "goals_for": 1,
+        "goals_against": 2
+      },
+      {
+        "season": 2014,
+        "competition": "V.League 1",
+        "matches_managed": 23,
+        "wins": 10,
+        "draws": 2,
+        "losses": 11,
+        "win_rate": 43.5,
+        "goals_for": 46,
+        "goals_against": 45
+      },
+      {
+        "season": 2014,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 50.0,
+        "goals_for": 4,
+        "goals_against": 3
+      },
+      {
+        "season": 2015,
+        "competition": "V.League 1",
+        "matches_managed": 15,
+        "wins": 7,
+        "draws": 3,
+        "losses": 5,
+        "win_rate": 46.7,
+        "goals_for": 19,
+        "goals_against": 18
+      },
+      {
+        "season": 2015,
+        "competition": "Cúp Quốc gia",
+        "matches_managed": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 50.0,
+        "goals_for": 4,
+        "goals_against": 7
+      }
+    ],
+    "matches_managed": 186,
+    "wins": 77,
+    "draws": 49,
+    "losses": 60,
+    "win_rate": 41.4,
+    "goals_for": 288,
+    "goals_against": 250,
+    "source": {
+      "verified": true,
+      "source_name": "Wikipedia, Báo Quảng Ninh, VFF & Flashscore.vn",
+      "source_url": "https://en.wikipedia.org/wiki/2015_V.League_1"
+    }
+  },
+  {
+    "id": "hoang-tho",
+    "full_name": "Hoàng Thọ",
+    "nationality": "Việt Nam",
+    "birth_date": "1977-07-24",
+    "birth_year": 1977,
+    "tenure_start": "2020-12-16",
+    "tenure_end": "2021-08-25",
+    "role": "HLV trưởng",
+    "photo_url": "https://pvf.com.vn/wp-content/uploads/2024/11/hoang-tho-300x400.png",
+    "bio_note": "Sinh ngày 24/07/1977; cựu tiền vệ Than Quảng Ninh (2002–2004) và trợ lý HLV từ năm 2006. Tiếp quản ghế HLV trưởng mùa 2021 giữa khủng hoảng tài chính nhưng vẫn đưa đội đứng hạng 3 V.League sau 12 vòng trước khi giải hủy vì COVID-19.",
+    "honors": [
+      "Hạng 3 V.League 1 2021 (khi giải tạm dừng sau Vòng 12)"
+    ],
+    "stats_scope_note": "Thống kê 12 trận chính thức tại V.League 1 2021.",
+    "missing_data_notes": [],
+    "seasons_stats": [
+      {
+        "season": 2021,
+        "competition": "V.League 1",
+        "matches_managed": 12,
+        "wins": 6,
+        "draws": 1,
+        "losses": 5,
+        "win_rate": 50.0,
+        "goals_for": 12,
+        "goals_against": 11
+      }
+    ],
+    "matches_managed": 12,
+    "wins": 6,
+    "draws": 1,
+    "losses": 5,
+    "win_rate": 50.0,
+    "goals_for": 12,
+    "goals_against": 11,
+    "source": {
+      "verified": true,
+      "source_name": "Transfermarkt, PVF.com.vn & Flashscore.vn",
+      "source_url": "https://pvf.com.vn/huan-luyen-vien-hoang-tho/"
+    }
+  },
+  {
+    "id": "pham-nhu-thuan",
+    "full_name": "Phạm Như Thuần",
+    "nationality": "Việt Nam",
+    "birth_date": "1975-10-22",
+    "birth_year": 1975,
+    "tenure_start": "2015-08-07",
+    "tenure_end": "2016-03-16",
+    "role": "HLV trưởng",
+    "photo_url": null,
+    "bio_note": "Cựu danh thủ ĐTQG tiếp quản Than Quảng Ninh từ Vòng 20 V.League 2015, giúp đội bứt tốc cán đích Hạng 4 chung cuộc mùa 2015 và dẫn dắt 4 vòng đầu V.League 2016.",
+    "honors": [
+      "Hạng 4 V.League 1 2015"
+    ],
+    "stats_scope_note": "Thống kê 11 trận chính thức tại V.League 1 (cuối mùa 2015 và 4 vòng đầu mùa 2016).",
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung bản quyền xác thực trên Wikipedia/VPF/Transfermarkt."
+    ],
+    "seasons_stats": [
+      {
+        "season": 2015,
+        "competition": "V.League 1",
+        "matches_managed": 7,
+        "wins": 4,
+        "draws": 0,
+        "losses": 3,
+        "win_rate": 57.1,
+        "goals_for": 15,
+        "goals_against": 9
+      },
+      {
+        "season": 2016,
+        "competition": "V.League 1",
+        "matches_managed": 4,
+        "wins": 1,
+        "draws": 1,
+        "losses": 2,
+        "win_rate": 25.0,
+        "goals_for": 4,
+        "goals_against": 6
+      }
+    ],
+    "matches_managed": 11,
+    "wins": 5,
+    "draws": 1,
+    "losses": 5,
+    "win_rate": 45.5,
+    "goals_for": 19,
+    "goals_against": 15,
+    "source": {
+      "verified": true,
+      "source_name": "Wikipedia, VPF & Flashscore.vn",
+      "source_url": "https://en.wikipedia.org/wiki/2016_V.League_1"
+    }
+  },
+  {
+    "id": "hoang-tho-caretaker-2015",
+    "full_name": "Hoàng Thọ (Giai đoạn tạm quyền 2015)",
+    "nationality": "Việt Nam",
+    "birth_date": "1977-07-24",
+    "birth_year": 1977,
+    "tenure_start": "2015-07-13",
+    "tenure_end": "2015-08-06",
+    "role": "HLV tạm quyền",
+    "photo_url": "https://pvf.com.vn/wp-content/uploads/2024/11/hoang-tho-300x400.png",
+    "bio_note": "Đảm nhận điều hành chuyên môn tạm quyền trong 4 vòng đấu (Vòng 16–19 V.League 1 2015) sau khi HLV Đinh Cao Nghĩa xin rút lui vì lý do sức khỏe.",
+    "honors": [],
+    "stats_scope_note": "Thống kê 4 trận chính thức tại V.League 1 2015 (Vòng 16–19).",
+    "missing_data_notes": [],
+    "seasons_stats": [
+      {
+        "season": 2015,
+        "competition": "V.League 1",
+        "matches_managed": 4,
+        "wins": 2,
+        "draws": 0,
+        "losses": 2,
+        "win_rate": 50.0,
+        "goals_for": 5,
+        "goals_against": 4
+      }
+    ],
+    "matches_managed": 4,
+    "wins": 2,
+    "draws": 0,
+    "losses": 2,
+    "win_rate": 50.0,
+    "goals_for": 5,
+    "goals_against": 4,
+    "source": {
+      "verified": true,
+      "source_name": "Bongdaplus, PVF.com.vn & Flashscore.vn",
+      "source_url": "https://pvf.com.vn/huan-luyen-vien-hoang-tho/"
+    }
+  }
+]

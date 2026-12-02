@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "2011-NATIONAL_CUP-Q3hot4NG",
+    "season": 2011,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/16",
+    "date": "2011-01-09",
+    "date_display": "09/01/2011",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hà Nội ACB",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": "3-2",
+    "result": "W",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/ha-noi-acb-CCPQimEi/than-quang-ninh-SfHU1dkt/?mid=Q3hot4NG",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2011-NATIONAL_CUP-voVc7tMF",
+    "season": 2011,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2011-01-15",
+    "date_display": "15/01/2011",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sanna Khánh Hòa BVN",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/khanh-hoa-Myp07Vu0/than-quang-ninh-SfHU1dkt/?mid=voVc7tMF",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2011-NATIONAL_CUP-2VlHrrRO",
+    "season": 2011,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/16",
+    "date": "2011-12-18",
+    "date_display": "18/12/2011",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "XSKT Cần Thơ",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": "2-4",
+    "result": "L",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/can-tho-Uq2wwQaQ/than-quang-ninh-SfHU1dkt/?mid=2VlHrrRO",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2013-NATIONAL_CUP-b1j8h3Qp",
+    "season": 2013,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2013-03-26",
+    "date_display": "26/03/2013",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Vissai Ninh Bình",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/ninh-binh-lIpQkS5P/than-quang-ninh-SfHU1dkt/?mid=b1j8h3Qp",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-NATIONAL_CUP-lYi4I3cD",
+    "season": 2014,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2014-05-18",
+    "date_display": "18/05/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": 6000,
+    "referee": "Nguyễn Tuấn Anh",
+    "is_home": true,
+    "opponent": "Sanna Khánh Hòa BVN",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 5,
+        "extra_minute": null,
+        "minute_display": "5'",
+        "type": "goal",
+        "player_name": "Nguyễn Huy Cường",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 24,
+        "extra_minute": null,
+        "minute_display": "24'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 38,
+        "extra_minute": null,
+        "minute_display": "38'",
+        "type": "goal",
+        "player_name": "Trần Đình Kha",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/khanh-hoa-Myp07Vu0/than-quang-ninh-SfHU1dkt/?mid=lYi4I3cD",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-NATIONAL_CUP-KzZTYOsf",
+    "season": 2014,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Tứ kết",
+    "date": "2014-06-08",
+    "date_display": "08/06/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": 10000,
+    "referee": "Nguyễn Trung Kiên (B)",
+    "is_home": true,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": "3-4",
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 22,
+        "extra_minute": null,
+        "minute_display": "22'",
+        "type": "goal",
+        "player_name": "Tạ Thái Học",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 25,
+        "extra_minute": null,
+        "minute_display": "25'",
+        "type": "goal",
+        "player_name": "Iheruome Uche",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 54,
+        "extra_minute": null,
+        "minute_display": "54'",
+        "type": "goal",
+        "player_name": "Võ Út Cường",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=KzZTYOsf",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2015-NATIONAL_CUP-0zdYxGM6",
+    "season": 2015,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/16",
+    "date": "2015-04-04",
+    "date_display": "04/04/2015",
+    "stadium": "SVĐ Tự Do, Huế",
+    "attendance": 4000,
+    "referee": "Trần Trung Hiếu",
+    "is_home": false,
+    "opponent": "CLB Bóng đá Huế",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": "3-2",
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 17,
+        "extra_minute": null,
+        "minute_display": "17'",
+        "type": "goal",
+        "player_name": "Nguyễn Quang Hải",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "goal",
+        "player_name": "Nguyễn Ngọc Tuấn Tú",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 49,
+        "extra_minute": null,
+        "minute_display": "49'",
+        "type": "goal",
+        "player_name": "Trương Ngọc Mười",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 57,
+        "extra_minute": null,
+        "minute_display": "57'",
+        "type": "goal",
+        "player_name": "Lê Bật Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hue-fc-OjxcKNsg/than-quang-ninh-SfHU1dkt/?mid=0zdYxGM6",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2015-NATIONAL_CUP-8xNV7zMt",
+    "season": 2015,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2015-06-20",
+    "date_display": "20/06/2015",
+    "stadium": "SVĐ Cẩm Phả, Quảng Ninh",
+    "attendance": 5000,
+    "referee": "Ngô Quốc Hưng",
+    "is_home": true,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 2,
+    "score_opp": 5,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 10,
+        "extra_minute": null,
+        "minute_display": "10'",
+        "type": "goal",
+        "player_name": "Gonzalo Marronkle",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 41,
+        "extra_minute": null,
+        "minute_display": "41'",
+        "type": "goal",
+        "player_name": "Đinh Hoàng Max",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Biển",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 74,
+        "extra_minute": null,
+        "minute_display": "74'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 78,
+        "extra_minute": null,
+        "minute_display": "78'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 1,
+        "minute_display": "90+1'",
+        "type": "goal",
+        "player_name": "Hoàng Vũ Samson",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn, Wikipedia & Bongdaplus",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=8xNV7zMt",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-02OFsm6D",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/16",
+    "date": "2016-04-02",
+    "date_display": "02/04/2016",
+    "stadium": "SVĐ Bình Phước",
+    "attendance": 1000,
+    "referee": "Nguyễn Minh Thuận",
+    "is_home": false,
+    "opponent": "Bình Phước",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 45,
+        "extra_minute": 1,
+        "minute_display": "45+1'",
+        "type": "goal",
+        "player_name": "Bùi Văn Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 50,
+        "extra_minute": null,
+        "minute_display": "50'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/truong-tuoi-dong-nai-6g0U8aqi/?mid=02OFsm6D",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-M94z73ZO",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2016-06-10",
+    "date_display": "10/06/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": 7000,
+    "referee": "Hoàng Ngọc Hà",
+    "is_home": true,
+    "opponent": "Đồng Tháp",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 15,
+        "extra_minute": null,
+        "minute_display": "15'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 35,
+        "extra_minute": null,
+        "minute_display": "35'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/aurora-saigon-united-lvKbDDmQ/than-quang-ninh-SfHU1dkt/?mid=M94z73ZO",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-rJ1ZOyeA",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Tứ kết",
+    "date": "2016-06-14",
+    "date_display": "14/06/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": 7000,
+    "referee": "Hoàng Anh Tuấn",
+    "is_home": true,
+    "opponent": "Long An",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 38,
+        "extra_minute": null,
+        "minute_display": "38'",
+        "type": "goal",
+        "player_name": "Huỳnh Trần Đức Thịnh",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 53,
+        "extra_minute": null,
+        "minute_display": "53'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/long-an-40Z46ke6/than-quang-ninh-SfHU1dkt/?mid=rJ1ZOyeA",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-Yqr4Nqy3",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Tứ kết",
+    "date": "2016-06-29",
+    "date_display": "29/06/2016",
+    "stadium": "SVĐ Long An",
+    "attendance": 1000,
+    "referee": "Nguyễn Trọng Thư",
+    "is_home": false,
+    "opponent": "Long An",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 58,
+        "extra_minute": null,
+        "minute_display": "58'",
+        "type": "goal",
+        "player_name": "Nguyễn Tài Lộc",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 85,
+        "extra_minute": null,
+        "minute_display": "85'",
+        "type": "goal",
+        "player_name": "Huỳnh Tấn Tài",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 89,
+        "extra_minute": null,
+        "minute_display": "89'",
+        "type": "own_goal",
+        "player_name": "Phạm Thanh Cường",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/long-an-40Z46ke6/than-quang-ninh-SfHU1dkt/?mid=Yqr4Nqy3",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-WtPiY0kL",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Bán kết",
+    "date": "2016-07-20",
+    "date_display": "20/07/2016",
+    "stadium": "SVĐ Gò Đậu",
+    "attendance": 2500,
+    "referee": "Phùng Đình Dũng",
+    "is_home": false,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 60,
+        "extra_minute": null,
+        "minute_display": "60'",
+        "type": "penalty",
+        "player_name": "Nguyễn Anh Đức",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 75,
+        "extra_minute": null,
+        "minute_display": "75'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=WtPiY0kL",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-bTQqzNK8",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Bán kết",
+    "date": "2016-08-03",
+    "date_display": "03/08/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": 8000,
+    "referee": "Nguyễn Hiền Triết",
+    "is_home": true,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": "Hòa 0–0 ở lượt về (tổng tỷ số 1–1), Than Quảng Ninh tiến vào Chung kết Cúp Quốc gia 2016 nhờ luật bàn thắng sân khách.",
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=bTQqzNK8",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-2PFNSvDr",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Chung kết",
+    "date": "2016-09-24",
+    "date_display": "24/09/2016",
+    "stadium": "SVĐ Cẩm Phả, Quảng Ninh",
+    "attendance": 8000,
+    "referee": "Nguyễn Trọng Thư",
+    "is_home": true,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 4,
+    "score_opp": 4,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": "Chung kết lượt đi Cúp Quốc gia 2016 đầy kịch tính với 8 bàn thắng tại Chảo lửa Cẩm Phả.",
+    "events": [
+      {
+        "minute": 26,
+        "extra_minute": null,
+        "minute_display": "26'",
+        "type": "goal",
+        "player_name": "Nguyễn Quang Hải",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 30,
+        "extra_minute": null,
+        "minute_display": "30'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "penalty",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 48,
+        "extra_minute": null,
+        "minute_display": "48'",
+        "type": "goal",
+        "player_name": "Phạm Văn Thành",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 51,
+        "extra_minute": null,
+        "minute_display": "51'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 54,
+        "extra_minute": null,
+        "minute_display": "54'",
+        "type": "goal",
+        "player_name": "Phạm Thành Lương",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 61,
+        "extra_minute": null,
+        "minute_display": "61'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 85,
+        "extra_minute": null,
+        "minute_display": "85'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=2PFNSvDr",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-NATIONAL_CUP-8MIVQIse",
+    "season": 2016,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Chung kết",
+    "date": "2016-09-29",
+    "date_display": "29/09/2016",
+    "stadium": "SVĐ Hàng Đẫy, Hà Nội",
+    "attendance": 8000,
+    "referee": "Nguyễn Đức Vũ",
+    "is_home": false,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": "Chung kết lượt về Cúp Quốc gia 2016 tại SVĐ Hàng Đẫy: Than Quảng Ninh thắng 2–1 (tổng tỷ số 6–5 sau 2 lượt), lần đầu tiên vô địch Cúp Quốc gia!",
+    "events": [
+      {
+        "minute": 34,
+        "extra_minute": null,
+        "minute_display": "34'",
+        "type": "goal",
+        "player_name": "Ngô Đức Thắng",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 49,
+        "extra_minute": null,
+        "minute_display": "49'",
+        "type": "goal",
+        "player_name": "Nguyễn Xuân Hùng",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 89,
+        "extra_minute": null,
+        "minute_display": "89'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=8MIVQIse",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2017-NATIONAL_CUP-SKj8p76l",
+    "season": 2017,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2017-06-04",
+    "date_display": "04/06/2017",
+    "stadium": "SVĐ Cẩm Phả, Quảng Ninh",
+    "attendance": 4500,
+    "referee": "Nguyễn Tuấn Anh",
+    "is_home": true,
+    "opponent": "Bình Phước",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 19,
+        "extra_minute": null,
+        "minute_display": "19'",
+        "type": "goal",
+        "player_name": "Dương Văn Khoa",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 83,
+        "extra_minute": null,
+        "minute_display": "83'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/truong-tuoi-dong-nai-6g0U8aqi/?mid=SKj8p76l",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2017-NATIONAL_CUP-xnlmcpjf",
+    "season": 2017,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Tứ kết",
+    "date": "2017-06-16",
+    "date_display": "16/06/2017",
+    "stadium": "SVĐ Cẩm Phả, Quảng Ninh",
+    "attendance": 5000,
+    "referee": "Nguyễn Trung Kiên A",
+    "is_home": true,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 0,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 14,
+        "extra_minute": null,
+        "minute_display": "14'",
+        "type": "goal",
+        "player_name": "Bùi Văn Long",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 22,
+        "extra_minute": null,
+        "minute_display": "22'",
+        "type": "goal",
+        "player_name": "Phan Văn Long",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 28,
+        "extra_minute": null,
+        "minute_display": "28'",
+        "type": "goal",
+        "player_name": "Đỗ Merlo",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=xnlmcpjf",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2017-NATIONAL_CUP-IPk3g2kJ",
+    "season": 2017,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Tứ kết",
+    "date": "2017-06-20",
+    "date_display": "20/06/2017",
+    "stadium": "SVĐ Hòa Xuân, Đà Nẵng",
+    "attendance": 5000,
+    "referee": "Nguyễn Quốc Hùng",
+    "is_home": false,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 10,
+        "extra_minute": null,
+        "minute_display": "10'",
+        "type": "penalty",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 12,
+        "extra_minute": null,
+        "minute_display": "12'",
+        "type": "goal",
+        "player_name": "Đỗ Merlo",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=IPk3g2kJ",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2018-NATIONAL_CUP-88HpHA1n",
+    "season": 2018,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/16",
+    "date": "2018-04-09",
+    "date_display": "09/04/2018",
+    "stadium": "SVĐ Pleiku, Gia Lai",
+    "attendance": 6000,
+    "referee": "Nguyễn Minh Thuận",
+    "is_home": false,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 0,
+    "score_opp": 5,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 10,
+        "extra_minute": null,
+        "minute_display": "10'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Toàn",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 36,
+        "extra_minute": null,
+        "minute_display": "36'",
+        "type": "penalty",
+        "player_name": "Lương Xuân Trường",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 46,
+        "extra_minute": null,
+        "minute_display": "46'",
+        "type": "goal",
+        "player_name": "Rimario",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "goal",
+        "player_name": "Rimario",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 86,
+        "extra_minute": null,
+        "minute_display": "86'",
+        "type": "goal",
+        "player_name": "Nguyễn Công Phượng",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=88HpHA1n",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2019-NATIONAL_CUP-WO8aYIFN",
+    "season": 2019,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2019-06-28",
+    "date_display": "28/06/2019",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": "4-5",
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 17,
+        "extra_minute": null,
+        "minute_display": "17'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 31,
+        "extra_minute": null,
+        "minute_display": "31'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Toàn",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 84,
+        "extra_minute": null,
+        "minute_display": "84'",
+        "type": "penalty",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 5,
+        "minute_display": "90+5'",
+        "type": "goal",
+        "player_name": "Chevaughn Walsh",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=WO8aYIFN",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-NATIONAL_CUP-EZS9IMoG",
+    "season": 2020,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Vòng 1/8",
+    "date": "2020-05-30",
+    "date_display": "30/05/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": 10000,
+    "referee": "Hoàng Ngọc Hà",
+    "is_home": true,
+    "opponent": "Nam Định",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": "5-4",
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Andre Fagan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 37,
+        "extra_minute": null,
+        "minute_display": "37'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 39,
+        "extra_minute": null,
+        "minute_display": "39'",
+        "type": "goal",
+        "player_name": "Rafaelson",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 41,
+        "extra_minute": null,
+        "minute_display": "41'",
+        "type": "goal",
+        "player_name": "Rafaelson",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/nam-dinh-riY859AC/than-quang-ninh-SfHU1dkt/?mid=EZS9IMoG",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-NATIONAL_CUP-UN6bQDJc",
+    "season": 2020,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Tứ kết",
+    "date": "2020-09-12",
+    "date_display": "12/09/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hồng Lĩnh Hà Tĩnh",
+    "score_tqn": 3,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 6,
+        "extra_minute": null,
+        "minute_display": "6'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 34,
+        "extra_minute": null,
+        "minute_display": "34'",
+        "type": "goal",
+        "player_name": "Victor Mansaray",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 45,
+        "extra_minute": 1,
+        "minute_display": "45+1'",
+        "type": "goal",
+        "player_name": "Geoffrey Kizito",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 63,
+        "extra_minute": null,
+        "minute_display": "63'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 86,
+        "extra_minute": null,
+        "minute_display": "86'",
+        "type": "penalty",
+        "player_name": "Bruno Henrique",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hong-linh-ha-tinh-jBPHGr0j/than-quang-ninh-SfHU1dkt/?mid=UN6bQDJc",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-NATIONAL_CUP-2FurOIJ6",
+    "season": 2020,
+    "competition": "Cúp Quốc gia",
+    "stage": "Cúp Quốc gia",
+    "round": "Bán kết",
+    "date": "2020-09-16",
+    "date_display": "16/09/2020",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Viettel",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 53,
+        "extra_minute": null,
+        "minute_display": "53'",
+        "type": "penalty",
+        "player_name": "Bruno Cantanhede",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 87,
+        "extra_minute": null,
+        "minute_display": "87'",
+        "type": "goal",
+        "player_name": "Nguyễn Hai Long",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 2,
+        "minute_display": "90+2'",
+        "type": "red_card",
+        "player_name": "Hồ Khắc Ngọc",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "goal",
+        "player_name": "Bùi Tiến Dũng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 5,
+        "minute_display": "90+5'",
+        "type": "red_card",
+        "player_name": "Dương Văn Hào",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/viettel-Gb6wjV0S/?mid=2FurOIJ6",
+      "last_checked": "2026-12-02"
+    }
+  }
+]

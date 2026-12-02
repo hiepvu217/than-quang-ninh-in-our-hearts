@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "2014-VL1-MksdOhmA",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 1",
+    "date": "2014-01-11",
+    "date_display": "11/01/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sông Lam Nghệ An",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 75,
+        "extra_minute": null,
+        "minute_display": "75'",
+        "type": "goal",
+        "player_name": "Phan Như Thuật",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/song-lam-nghe-an-UBWx5muP/than-quang-ninh-SfHU1dkt/?mid=MksdOhmA",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-6evrFlAd",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 2",
+    "date": "2014-01-17",
+    "date_display": "17/01/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Vissai Ninh Bình",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": "Kết quả trận đấu sau đó bị VFF hủy bỏ do CLB Vissai Ninh Bình rút lui giữa mùa giải 2014.",
+    "events": [
+      {
+        "minute": 21,
+        "extra_minute": null,
+        "minute_display": "21'",
+        "type": "goal",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 48,
+        "extra_minute": null,
+        "minute_display": "48'",
+        "type": "goal",
+        "player_name": "Peter Omoduemuke",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 51,
+        "extra_minute": null,
+        "minute_display": "51'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 77,
+        "extra_minute": null,
+        "minute_display": "77'",
+        "type": "red_card",
+        "player_name": "Lê Văn Thắng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 85,
+        "extra_minute": null,
+        "minute_display": "85'",
+        "type": "red_card",
+        "player_name": "Lê Bật Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/ninh-binh-lIpQkS5P/than-quang-ninh-SfHU1dkt/?mid=6evrFlAd",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-nFaHTmPk",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 3",
+    "date": "2014-01-25",
+    "date_display": "25/01/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=nFaHTmPk",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-WS6Hjn6N",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 4",
+    "date": "2014-02-09",
+    "date_display": "09/02/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Long An",
+    "score_tqn": 3,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "goal",
+        "player_name": "Nguyễn Xuân Ngọc",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 79,
+        "extra_minute": null,
+        "minute_display": "79'",
+        "type": "goal",
+        "player_name": "Nguyễn Xuân Ngọc",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 81,
+        "extra_minute": null,
+        "minute_display": "81'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/long-an-40Z46ke6/than-quang-ninh-SfHU1dkt/?mid=WS6Hjn6N",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-Wreu6R5A",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 5",
+    "date": "2014-02-15",
+    "date_display": "15/02/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 73,
+        "extra_minute": null,
+        "minute_display": "73'",
+        "type": "goal",
+        "player_name": "Giang Trần Quách Tân",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 78,
+        "extra_minute": null,
+        "minute_display": "78'",
+        "type": "goal",
+        "player_name": "Phan Thanh Hưng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 6,
+        "minute_display": "90+6'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 8,
+        "minute_display": "90+8'",
+        "type": "goal",
+        "player_name": "Nguyễn Xuân Ngọc",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=Wreu6R5A",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-jmS5Mnji",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 6",
+    "date": "2014-02-21",
+    "date_display": "21/02/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 3,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 35,
+        "extra_minute": null,
+        "minute_display": "35'",
+        "type": "goal",
+        "player_name": "Anjembe T.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 54,
+        "extra_minute": null,
+        "minute_display": "54'",
+        "type": "goal",
+        "player_name": "Nguyễn Hoàng Helio",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 65,
+        "extra_minute": null,
+        "minute_display": "65'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 73,
+        "extra_minute": null,
+        "minute_display": "73'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=jmS5Mnji",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-pEZ2bz41",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 7",
+    "date": "2014-02-27",
+    "date_display": "27/02/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Đồng Nai",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 30,
+        "extra_minute": null,
+        "minute_display": "30'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 42,
+        "extra_minute": null,
+        "minute_display": "42'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 55,
+        "extra_minute": null,
+        "minute_display": "55'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 78,
+        "extra_minute": null,
+        "minute_display": "78'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Anh",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/dong-nai-fydUYIh4/than-quang-ninh-SfHU1dkt/?mid=pEZ2bz41",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-0MHkMwd8",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 8",
+    "date": "2014-03-15",
+    "date_display": "15/03/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hải Phòng",
+    "score_tqn": 0,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 16,
+        "extra_minute": null,
+        "minute_display": "16'",
+        "type": "goal",
+        "player_name": "Đinh Tiến Thành",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 47,
+        "extra_minute": null,
+        "minute_display": "47'",
+        "type": "goal",
+        "player_name": "Lucas Gaucho",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 61,
+        "extra_minute": null,
+        "minute_display": "61'",
+        "type": "goal",
+        "player_name": "Hồ Văn Thuận",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hai-phong-W2JuAXes/than-quang-ninh-SfHU1dkt/?mid=0MHkMwd8",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-042lAX2D",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 9",
+    "date": "2014-03-23",
+    "date_display": "23/03/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 3,
+        "extra_minute": null,
+        "minute_display": "3'",
+        "type": "goal",
+        "player_name": "Lê Bật Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 80,
+        "extra_minute": null,
+        "minute_display": "80'",
+        "type": "goal",
+        "player_name": "Gonzalo Marronkle",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 87,
+        "extra_minute": null,
+        "minute_display": "87'",
+        "type": "goal",
+        "player_name": "Samson Olaleye",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=042lAX2D",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-vkzBRYXm",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 10",
+    "date": "2014-03-29",
+    "date_display": "29/03/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Quảng Nam",
+    "score_tqn": 3,
+    "score_opp": 6,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 3,
+        "extra_minute": null,
+        "minute_display": "3'",
+        "type": "goal",
+        "player_name": "Annas D.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 20,
+        "extra_minute": null,
+        "minute_display": "20'",
+        "type": "goal",
+        "player_name": "Annas D.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 22,
+        "extra_minute": null,
+        "minute_display": "22'",
+        "type": "goal",
+        "player_name": "Đinh Thanh Trung",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 40,
+        "extra_minute": null,
+        "minute_display": "40'",
+        "type": "goal",
+        "player_name": "Kisekka H.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 54,
+        "extra_minute": null,
+        "minute_display": "54'",
+        "type": "goal",
+        "player_name": "Adamu Y.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 63,
+        "extra_minute": null,
+        "minute_display": "63'",
+        "type": "goal",
+        "player_name": "Trịnh Hoài Nam",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 76,
+        "extra_minute": null,
+        "minute_display": "76'",
+        "type": "goal",
+        "player_name": "Adamu Y.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 83,
+        "extra_minute": null,
+        "minute_display": "83'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 88,
+        "extra_minute": null,
+        "minute_display": "88'",
+        "type": "goal",
+        "player_name": "Hoàng Văn Hà",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/quang-nam-4tCene93/than-quang-ninh-SfHU1dkt/?mid=vkzBRYXm",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-nDW6ofPJ",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 11",
+    "date": "2014-04-06",
+    "date_display": "06/04/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hùng Vương An Giang",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 41,
+        "extra_minute": null,
+        "minute_display": "41'",
+        "type": "goal",
+        "player_name": "Peter Omoduemuke",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/an-do-an-giang-dW3VvnVD/than-quang-ninh-SfHU1dkt/?mid=nDW6ofPJ",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-MmdFgiHt",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 13",
+    "date": "2014-04-18",
+    "date_display": "18/04/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Thanh Hóa",
+    "score_tqn": 2,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 14,
+        "extra_minute": null,
+        "minute_display": "14'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 28,
+        "extra_minute": null,
+        "minute_display": "28'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Lê Đức Tuấn",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 34,
+        "extra_minute": null,
+        "minute_display": "34'",
+        "type": "goal",
+        "player_name": "Lê Đức Tuấn",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 53,
+        "extra_minute": null,
+        "minute_display": "53'",
+        "type": "goal",
+        "player_name": "Lê Văn Tân",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/thanh-hoa-b5Rh9ait/?mid=MmdFgiHt",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-nesulmoI",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 14",
+    "date": "2014-04-26",
+    "date_display": "26/04/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Thanh Hóa",
+    "score_tqn": 1,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/thanh-hoa-b5Rh9ait/?mid=nesulmoI",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-QN7R05ta",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 15",
+    "date": "2014-05-03",
+    "date_display": "03/05/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 2,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 6,
+        "extra_minute": null,
+        "minute_display": "6'",
+        "type": "goal",
+        "player_name": "Anjembe T.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 27,
+        "extra_minute": null,
+        "minute_display": "27'",
+        "type": "penalty",
+        "player_name": "Anjembe T.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 45,
+        "extra_minute": 1,
+        "minute_display": "45+1'",
+        "type": "own_goal",
+        "player_name": "Nguyễn Hoàng Helio",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 59,
+        "extra_minute": null,
+        "minute_display": "59'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 80,
+        "extra_minute": null,
+        "minute_display": "80'",
+        "type": "goal",
+        "player_name": "Anjembe T.",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=QN7R05ta",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-tzjI90PT",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 16",
+    "date": "2014-05-24",
+    "date_display": "24/05/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Long An",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 49,
+        "extra_minute": null,
+        "minute_display": "49'",
+        "type": "goal",
+        "player_name": "Ganiyu Oseni",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 58,
+        "extra_minute": null,
+        "minute_display": "58'",
+        "type": "goal",
+        "player_name": "Nguyễn Đình Hiệp",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 66,
+        "extra_minute": null,
+        "minute_display": "66'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "red_card",
+        "player_name": "Bùi Trọng Nghĩa",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/long-an-40Z46ke6/than-quang-ninh-SfHU1dkt/?mid=tzjI90PT",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-UyIvR1f4",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 17",
+    "date": "2014-05-31",
+    "date_display": "31/05/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 46,
+        "extra_minute": null,
+        "minute_display": "46'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 66,
+        "extra_minute": null,
+        "minute_display": "66'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 83,
+        "extra_minute": null,
+        "minute_display": "83'",
+        "type": "goal",
+        "player_name": "Lê Tấn Tài",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=UyIvR1f4",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-0boQxagG",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 18",
+    "date": "2014-06-15",
+    "date_display": "15/06/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sông Lam Nghệ An",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 74,
+        "extra_minute": null,
+        "minute_display": "74'",
+        "type": "goal",
+        "player_name": "Sunday Emmanuel",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 2,
+        "minute_display": "90+2'",
+        "type": "goal",
+        "player_name": "Sầm Ngọc Đức",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "goal",
+        "player_name": "Lê Công Vinh",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/song-lam-nghe-an-UBWx5muP/than-quang-ninh-SfHU1dkt/?mid=0boQxagG",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-GCbQfwE8",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 19",
+    "date": "2014-06-22",
+    "date_display": "22/06/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 4,
+    "score_opp": 6,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 19,
+        "extra_minute": null,
+        "minute_display": "19'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 22,
+        "extra_minute": null,
+        "minute_display": "22'",
+        "type": "goal",
+        "player_name": "Hector H.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 25,
+        "extra_minute": null,
+        "minute_display": "25'",
+        "type": "goal",
+        "player_name": "Nguyễn Ngọc Duy",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Nguyễn Ngọc Duy",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "goal",
+        "player_name": "Nguyễn Xuân Hùng",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 50,
+        "extra_minute": null,
+        "minute_display": "50'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 63,
+        "extra_minute": null,
+        "minute_display": "63'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 69,
+        "extra_minute": null,
+        "minute_display": "69'",
+        "type": "red_card",
+        "player_name": "Nguyễn Văn Việt",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 73,
+        "extra_minute": null,
+        "minute_display": "73'",
+        "type": "penalty",
+        "player_name": "Gonzalo Marronkle",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 79,
+        "extra_minute": null,
+        "minute_display": "79'",
+        "type": "goal",
+        "player_name": "Phạm Thành Lương",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 5,
+        "minute_display": "90+5'",
+        "type": "goal",
+        "player_name": "Phạm Văn Thuận",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=GCbQfwE8",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-863ndseU",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 20",
+    "date": "2014-07-06",
+    "date_display": "06/07/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 3,
+    "score_opp": 4,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 15,
+        "extra_minute": null,
+        "minute_display": "15'",
+        "type": "goal",
+        "player_name": "Jhonatan Bernardo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 48,
+        "extra_minute": null,
+        "minute_display": "48'",
+        "type": "goal",
+        "player_name": "Valentic A.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 51,
+        "extra_minute": null,
+        "minute_display": "51'",
+        "type": "goal",
+        "player_name": "Hồ Ngọc Thắng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 87,
+        "extra_minute": null,
+        "minute_display": "87'",
+        "type": "goal",
+        "player_name": "Bùi Trọng Nghĩa",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 4,
+        "minute_display": "90+4'",
+        "type": "goal",
+        "player_name": "Nguyễn Vũ Phong",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 5,
+        "minute_display": "90+5'",
+        "type": "goal",
+        "player_name": "Peter Omoduemuke",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=863ndseU",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-4deebCK0",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 21",
+    "date": "2014-07-20",
+    "date_display": "20/07/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Đồng Nai",
+    "score_tqn": 5,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 12,
+        "extra_minute": null,
+        "minute_display": "12'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Anh",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 19,
+        "extra_minute": null,
+        "minute_display": "19'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 35,
+        "extra_minute": null,
+        "minute_display": "35'",
+        "type": "goal",
+        "player_name": "Sunday Emmanuel",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 44,
+        "extra_minute": null,
+        "minute_display": "44'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 48,
+        "extra_minute": null,
+        "minute_display": "48'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 65,
+        "extra_minute": null,
+        "minute_display": "65'",
+        "type": "goal",
+        "player_name": "Sunday Emmanuel",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 85,
+        "extra_minute": null,
+        "minute_display": "85'",
+        "type": "goal",
+        "player_name": "Melquiades",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "goal",
+        "player_name": "Melquiades",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/dong-nai-fydUYIh4/than-quang-ninh-SfHU1dkt/?mid=4deebCK0",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-fJBx71ic",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 22",
+    "date": "2014-07-27",
+    "date_display": "27/07/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hùng Vương An Giang",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 37,
+        "extra_minute": null,
+        "minute_display": "37'",
+        "type": "red_card",
+        "player_name": "Ajala F.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 45,
+        "extra_minute": 2,
+        "minute_display": "45+2'",
+        "type": "goal",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 56,
+        "extra_minute": null,
+        "minute_display": "56'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 69,
+        "extra_minute": null,
+        "minute_display": "69'",
+        "type": "goal",
+        "player_name": "Sunday Emmanuel",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 77,
+        "extra_minute": null,
+        "minute_display": "77'",
+        "type": "red_card",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 77,
+        "extra_minute": null,
+        "minute_display": "77'",
+        "type": "red_card",
+        "player_name": "Bùi Văn Sang",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/an-do-an-giang-dW3VvnVD/than-quang-ninh-SfHU1dkt/?mid=fJBx71ic",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-E7tDoZze",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 23",
+    "date": "2014-08-03",
+    "date_display": "03/08/2014",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hải Phòng",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 16,
+        "extra_minute": null,
+        "minute_display": "16'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 20,
+        "extra_minute": null,
+        "minute_display": "20'",
+        "type": "goal",
+        "player_name": "Majabvi J.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 85,
+        "extra_minute": null,
+        "minute_display": "85'",
+        "type": "penalty",
+        "player_name": "Nguyễn Quang Hải",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hai-phong-W2JuAXes/than-quang-ninh-SfHU1dkt/?mid=E7tDoZze",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2014-VL1-2k2c2w6S",
+    "season": 2014,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 24",
+    "date": "2014-08-10",
+    "date_display": "10/08/2014",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Quảng Nam",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 68,
+        "extra_minute": null,
+        "minute_display": "68'",
+        "type": "penalty",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 1,
+        "minute_display": "90+1'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/quang-nam-4tCene93/than-quang-ninh-SfHU1dkt/?mid=2k2c2w6S",
+      "last_checked": "2026-12-02"
+    }
+  }
+]

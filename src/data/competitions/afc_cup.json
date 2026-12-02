@@ -1,0 +1,520 @@
+[
+  {
+    "id": "2017-AFC_CUP-ATnjinff",
+    "season": 2017,
+    "competition": "AFC Cup",
+    "stage": "AFC Cup",
+    "round": "Vòng bảng",
+    "date": "2017-03-08",
+    "date_display": "08/03/2017",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Yadanarbon (Myanmar)",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 22,
+        "extra_minute": null,
+        "minute_display": "22'",
+        "type": "goal",
+        "player_name": "Yan Paing",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "penalty",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/yadanarbon-2a4xPZ60/?mid=ATnjinff",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2017-AFC_CUP-feFwjpLC",
+    "season": 2017,
+    "competition": "AFC Cup",
+    "stage": "AFC Cup",
+    "round": "Vòng bảng",
+    "date": "2017-03-14",
+    "date_display": "14/03/2017",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Home United (Singapore)",
+    "score_tqn": 2,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 3,
+        "extra_minute": null,
+        "minute_display": "3'",
+        "type": "goal",
+        "player_name": "Song Ui-young",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 40,
+        "extra_minute": null,
+        "minute_display": "40'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 58,
+        "extra_minute": null,
+        "minute_display": "58'",
+        "type": "goal",
+        "player_name": "Faris Ramli",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 76,
+        "extra_minute": null,
+        "minute_display": "76'",
+        "type": "red_card",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 84,
+        "extra_minute": null,
+        "minute_display": "84'",
+        "type": "goal",
+        "player_name": "Song Ui-young",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/lion-city-sailors-OnKeiOGI/than-quang-ninh-SfHU1dkt/?mid=feFwjpLC",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2017-AFC_CUP-6VIsk4zJ",
+    "season": 2017,
+    "competition": "AFC Cup",
+    "stage": "AFC Cup",
+    "round": "Vòng bảng",
+    "date": "2017-04-05",
+    "date_display": "05/04/2017",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Home United (Singapore)",
+    "score_tqn": 4,
+    "score_opp": 5,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 10,
+        "extra_minute": null,
+        "minute_display": "10'",
+        "type": "goal",
+        "player_name": "Khairul Nizam",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 15,
+        "extra_minute": null,
+        "minute_display": "15'",
+        "type": "penalty",
+        "player_name": "Stipe Plazibat",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 36,
+        "extra_minute": null,
+        "minute_display": "36'",
+        "type": "own_goal",
+        "player_name": "Juma'at Jantan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 44,
+        "extra_minute": null,
+        "minute_display": "44'",
+        "type": "goal",
+        "player_name": "Bùi Văn Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 64,
+        "extra_minute": null,
+        "minute_display": "64'",
+        "type": "goal",
+        "player_name": "Stipe Plazibat",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 69,
+        "extra_minute": null,
+        "minute_display": "69'",
+        "type": "goal",
+        "player_name": "Stipe Plazibat",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 78,
+        "extra_minute": null,
+        "minute_display": "78'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 86,
+        "extra_minute": null,
+        "minute_display": "86'",
+        "type": "goal",
+        "player_name": "Stipe Plazibat",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 2,
+        "minute_display": "90+2'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/lion-city-sailors-OnKeiOGI/than-quang-ninh-SfHU1dkt/?mid=6VIsk4zJ",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2017-AFC_CUP-v9v7m4gJ",
+    "season": 2017,
+    "competition": "AFC Cup",
+    "stage": "AFC Cup",
+    "round": "Vòng bảng",
+    "date": "2017-05-02",
+    "date_display": "02/05/2017",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Yadanarbon (Myanmar)",
+    "score_tqn": 3,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 38,
+        "extra_minute": null,
+        "minute_display": "38'",
+        "type": "own_goal",
+        "player_name": "Nay Myo Aung",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 56,
+        "extra_minute": null,
+        "minute_display": "56'",
+        "type": "goal",
+        "player_name": "Dương Văn Khoa",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 73,
+        "extra_minute": null,
+        "minute_display": "73'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/yadanarbon-2a4xPZ60/?mid=v9v7m4gJ",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-AFC_CUP-SjKY54sH",
+    "season": 2020,
+    "competition": "AFC Cup",
+    "stage": "AFC Cup",
+    "round": "Vòng 1",
+    "date": "2020-02-11",
+    "date_display": "11/02/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Bali United (Indonesia)",
+    "score_tqn": 1,
+    "score_opp": 4,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 4,
+        "extra_minute": null,
+        "minute_display": "4'",
+        "type": "red_card",
+        "player_name": "Andre Fagan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 20,
+        "extra_minute": null,
+        "minute_display": "20'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": "Neven Lastro",
+        "team": "TQN"
+      },
+      {
+        "minute": 46,
+        "extra_minute": null,
+        "minute_display": "46'",
+        "type": "goal",
+        "player_name": "Rahmat",
+        "assist_by": "Ilija Spasojević",
+        "team": "OPP"
+      },
+      {
+        "minute": 50,
+        "extra_minute": null,
+        "minute_display": "50'",
+        "type": "goal",
+        "player_name": "Melvin Platje",
+        "assist_by": "Sergio P.",
+        "team": "OPP"
+      },
+      {
+        "minute": 73,
+        "extra_minute": null,
+        "minute_display": "73'",
+        "type": "penalty",
+        "player_name": "Ilija Spasojević",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 77,
+        "extra_minute": null,
+        "minute_display": "77'",
+        "type": "goal",
+        "player_name": "Melvin Platje",
+        "assist_by": "Adsit G.",
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/bali-united-W82OaQl9/than-quang-ninh-SfHU1dkt/?mid=SjKY54sH",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-AFC_CUP-0ITXPrVg",
+    "season": 2020,
+    "competition": "AFC Cup",
+    "stage": "AFC Cup",
+    "round": "Vòng 2",
+    "date": "2020-02-25",
+    "date_display": "25/02/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Ceres-Negros (Philippines)",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 26,
+        "extra_minute": null,
+        "minute_display": "26'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": "Nguyễn Hải Huy",
+        "team": "TQN"
+      },
+      {
+        "minute": 45,
+        "extra_minute": 3,
+        "minute_display": "45+3'",
+        "type": "penalty",
+        "player_name": "Bienvenido Marañón",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 62,
+        "extra_minute": null,
+        "minute_display": "62'",
+        "type": "goal",
+        "player_name": "OJ Porteria",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": "Mạc Hồng Quân",
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/united-city-zNc0MriU/?mid=0ITXPrVg",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2020-AFC_CUP-l68s4rCT",
+    "season": 2020,
+    "competition": "AFC Cup",
+    "stage": "AFC Cup",
+    "round": "Vòng 3",
+    "date": "2020-03-11",
+    "date_display": "11/03/2020",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "PKR Svay Rieng (Campuchia)",
+    "score_tqn": 4,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": "Trận đấu cuối cùng của Than Quảng Ninh tại AFC Cup 2020 trước khi AFC hủy giải vì đại dịch COVID-19.",
+    "events": [
+      {
+        "minute": 36,
+        "extra_minute": null,
+        "minute_display": "36'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": "Mạc Hồng Quân",
+        "team": "TQN"
+      },
+      {
+        "minute": 45,
+        "extra_minute": null,
+        "minute_display": "45'",
+        "type": "goal",
+        "player_name": "Privat Mbarga",
+        "assist_by": "Soeuy V.",
+        "team": "OPP"
+      },
+      {
+        "minute": 57,
+        "extra_minute": null,
+        "minute_display": "57'",
+        "type": "goal",
+        "player_name": "Neven Lastro",
+        "assist_by": "Giang Trần Quách Tân",
+        "team": "TQN"
+      },
+      {
+        "minute": 77,
+        "extra_minute": null,
+        "minute_display": "77'",
+        "type": "goal",
+        "player_name": "Jermie Lynch",
+        "assist_by": "Giang Trần Quách Tân",
+        "team": "TQN"
+      },
+      {
+        "minute": 86,
+        "extra_minute": null,
+        "minute_display": "86'",
+        "type": "goal",
+        "player_name": "Đào Nhật Minh",
+        "assist_by": "Nghiêm Xuân Tú",
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/svay-rieng-IHTx6E4O/than-quang-ninh-SfHU1dkt/?mid=l68s4rCT",
+      "last_checked": "2026-12-02"
+    }
+  }
+]

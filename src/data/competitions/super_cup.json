@@ -1,0 +1,85 @@
+[
+  {
+    "id": "2016-SUPER_CUP-2ZTibZ4Q",
+    "season": 2016,
+    "competition": "Siêu Cúp Quốc gia",
+    "stage": "Siêu Cúp Quốc gia",
+    "round": "Chung kết",
+    "date": "2016-12-29",
+    "date_display": "29/12/2016",
+    "stadium": "SVĐ Hàng Đẫy, Hà Nội",
+    "attendance": 4000,
+    "referee": "Võ Minh Trí",
+    "is_home": false,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 3,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": "4-2",
+    "result": "W",
+    "note": "Than Quảng Ninh hòa Hà Nội FC 3–3 sau 90 phút trên SVĐ Hàng Đẫy và thắng 4–2 ở loạt luân lưu 11m để giành Siêu Cúp Quốc gia 2016.",
+    "events": [
+      {
+        "minute": 3,
+        "extra_minute": null,
+        "minute_display": "3'",
+        "type": "goal",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 28,
+        "extra_minute": null,
+        "minute_display": "28'",
+        "type": "goal",
+        "player_name": "Phạm Thành Lương",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 51,
+        "extra_minute": null,
+        "minute_display": "51'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 58,
+        "extra_minute": null,
+        "minute_display": "58'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 74,
+        "extra_minute": null,
+        "minute_display": "74'",
+        "type": "goal",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 79,
+        "extra_minute": null,
+        "minute_display": "79'",
+        "type": "goal",
+        "player_name": "Gonzalo Marronkle",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn & Wikipedia",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=2ZTibZ4Q",
+      "last_checked": "2026-12-02"
+    }
+  }
+]

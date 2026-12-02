@@ -1,0 +1,99 @@
+name: Build & Data Integrity CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Verify offline data integrity & build artifacts
+        run: |
+          python3 - <<'PY'
+          import glob
+          import json
+          import os
+          import re
+
+          all_files = sorted(glob.glob("src/data/seasons/*.json")) + sorted(glob.glob("src/data/competitions/*.json"))
+          total_matches = 0
+          mismatches = 0
+          for fp in all_files:
+              with open(fp, encoding="utf-8") as f:
+                  ms = json.load(f)
+              for m in ms:
+                  total_matches += 1
+                  evs = m.get("events", [])
+                  if not evs:
+                      continue
+                  tqn_g = sum(1 for e in evs if e["team"] == "TQN" and e["type"] in ("goal", "penalty", "own_goal"))
+                  opp_g = sum(1 for e in evs if e["team"] == "OPP" and e["type"] in ("goal", "penalty", "own_goal"))
+                  if tqn_g != m["score_tqn"] or opp_g != m["score_opp"]:
+                      mismatches += 1
+                      print(f"Mismatch: {fp} {m['date']} vs {m['opponent']}")
+          assert total_matches == 363, f"Expected 363 matches, got {total_matches}"
+          assert mismatches == 0, f"Found {mismatches} match score mismatches"
+
+          with open("src/data/players.json", encoding="utf-8") as f:
+              players = json.load(f)
+          false_zeros = 0
+          for p in players:
+              cov = p.get("career_coverage", {})
+              ct = p.get("career_totals", {})
+              for field in ("appearances", "goals", "assists", "yellow_cards", "red_cards", "minutes_played"):
+                  if cov.get(field, {}).get("status") == "partial" and ct.get(field) == 0:
+                      false_zeros += 1
+          assert len(players) == 119, f"Expected 119 players, got {len(players)}"
+          assert false_zeros == 0, f"Found {false_zeros} false zeros"
+
+          vl1_player_goals = sum(
+              r["goals"] or 0
+              for p in players
+              for r in p["seasons_stats"]
+              if r["competition"] == "V.League 1"
+          )
+          vl1_match_goals = 0
+          for fp in sorted(glob.glob("src/data/seasons/*.json")):
+              with open(fp, encoding="utf-8") as f:
+                  for m in json.load(f):
+                      for e in m["events"]:
+                          if e["team"] == "TQN" and e["type"] in ("goal", "penalty"):
+                              vl1_match_goals += 1
+          assert vl1_player_goals == vl1_match_goals == 280, (
+              f"VL1 goals mismatch: player={vl1_player_goals}, match={vl1_match_goals}"
+          )
+
+          with open("src/data/coaches.json", encoding="utf-8") as f:
+              coaches = json.load(f)
+          coach_sum = sum(c["matches_managed"] for c in coaches)
+          assert len(coaches) == 5, f"Expected 5 coaching stints, got {len(coaches)}"
+          assert coach_sum == 357, f"Expected 357 official coach matches, got {coach_sum}"
+
+          with open("src/data/fanzone.js", encoding="utf-8") as f:
+              fz_txt = f.read()
+          yt_ids = re.findall(r"youtubeId:\s*'([a-zA-Z0-9_-]{11})'", fz_txt)
+          assert len(yt_ids) == 15, f"Expected 15 YouTube IDs in fanzone.js, got {len(yt_ids)}"
+
+          for required in ("public/tqn-logo.svg", "public/og-cover.png", "dist/index.html"):
+              assert os.path.exists(required) and os.path.getsize(required) > 0, f"Missing {required}"
+
+          print(f"CI offline integrity passed: {total_matches} matches, {len(players)} players, {coach_sum} coach matches, {len(yt_ids)} videos.")
+          PY

@@ -1,0 +1,1492 @@
+[
+  {
+    "id": "2016-VL1-4E8x3CyI",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 1",
+    "date": "2016-02-21",
+    "date_display": "21/02/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sanna Khánh Hòa BVN",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 23,
+        "extra_minute": null,
+        "minute_display": "23'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 63,
+        "extra_minute": null,
+        "minute_display": "63'",
+        "type": "goal",
+        "player_name": "Cao Văn Triển",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/khanh-hoa-Myp07Vu0/than-quang-ninh-SfHU1dkt/?mid=4E8x3CyI",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-61sBWDTg",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 2",
+    "date": "2016-02-27",
+    "date_display": "27/02/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 1,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 66,
+        "extra_minute": null,
+        "minute_display": "66'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=61sBWDTg",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-ngCH33xg",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 3",
+    "date": "2016-03-06",
+    "date_display": "06/03/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=ngCH33xg",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-GY3YaLyI",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 4",
+    "date": "2016-03-12",
+    "date_display": "12/03/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Thanh Hóa",
+    "score_tqn": 2,
+    "score_opp": 4,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 29,
+        "extra_minute": null,
+        "minute_display": "29'",
+        "type": "goal",
+        "player_name": "Firer I.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 43,
+        "extra_minute": null,
+        "minute_display": "43'",
+        "type": "penalty",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 47,
+        "extra_minute": null,
+        "minute_display": "47'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 62,
+        "extra_minute": null,
+        "minute_display": "62'",
+        "type": "goal",
+        "player_name": "Ngô Hoàng Thịnh",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 77,
+        "extra_minute": null,
+        "minute_display": "77'",
+        "type": "goal",
+        "player_name": "Firer I.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 82,
+        "extra_minute": null,
+        "minute_display": "82'",
+        "type": "goal",
+        "player_name": "Pape Omar Faye",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/thanh-hoa-b5Rh9ait/?mid=GY3YaLyI",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-jTwBDv6H",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 5",
+    "date": "2016-04-10",
+    "date_display": "10/04/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 69,
+        "extra_minute": null,
+        "minute_display": "69'",
+        "type": "goal",
+        "player_name": "Nguyễn Tiến Duy",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=jTwBDv6H",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-d60xUajb",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 6",
+    "date": "2016-04-16",
+    "date_display": "16/04/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sông Lam Nghệ An",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 18,
+        "extra_minute": null,
+        "minute_display": "18'",
+        "type": "goal",
+        "player_name": "Marshal O.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 52,
+        "extra_minute": null,
+        "minute_display": "52'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 66,
+        "extra_minute": null,
+        "minute_display": "66'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": null,
+        "minute_display": "90'",
+        "type": "goal",
+        "player_name": "Ngô Đức Thắng",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/song-lam-nghe-an-UBWx5muP/than-quang-ninh-SfHU1dkt/?mid=d60xUajb",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-OKGI9V4q",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 7",
+    "date": "2016-04-23",
+    "date_display": "23/04/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Hải Phòng",
+    "score_tqn": 1,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 15,
+        "extra_minute": null,
+        "minute_display": "15'",
+        "type": "goal",
+        "player_name": "Nguyễn Đình Bảo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 27,
+        "extra_minute": null,
+        "minute_display": "27'",
+        "type": "goal",
+        "player_name": "Lê Văn Thắng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 64,
+        "extra_minute": null,
+        "minute_display": "64'",
+        "type": "red_card",
+        "player_name": "Vương Quốc Trung",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 65,
+        "extra_minute": null,
+        "minute_display": "65'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hai-phong-W2JuAXes/than-quang-ninh-SfHU1dkt/?mid=OKGI9V4q",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-Ai7hM8lk",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 8",
+    "date": "2016-04-30",
+    "date_display": "30/04/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Đồng Tháp",
+    "score_tqn": 4,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 15,
+        "extra_minute": null,
+        "minute_display": "15'",
+        "type": "goal",
+        "player_name": "Nguyễn Minh Tùng",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 30,
+        "extra_minute": null,
+        "minute_display": "30'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 36,
+        "extra_minute": null,
+        "minute_display": "36'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 37,
+        "extra_minute": null,
+        "minute_display": "37'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/aurora-saigon-united-lvKbDDmQ/than-quang-ninh-SfHU1dkt/?mid=Ai7hM8lk",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-IDfauleR",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 9",
+    "date": "2016-05-07",
+    "date_display": "07/05/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Sài Gòn FC",
+    "score_tqn": 1,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 88,
+        "extra_minute": null,
+        "minute_display": "88'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/sai-gon-fc-Or0nwR8g/than-quang-ninh-SfHU1dkt/?mid=IDfauleR",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-dSXoWqID",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 10",
+    "date": "2016-05-13",
+    "date_display": "13/05/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Quảng Nam",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 20,
+        "extra_minute": null,
+        "minute_display": "20'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 29,
+        "extra_minute": null,
+        "minute_display": "29'",
+        "type": "goal",
+        "player_name": "Đinh Thanh Trung",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/quang-nam-4tCene93/than-quang-ninh-SfHU1dkt/?mid=dSXoWqID",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-0KQDjZKP",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 11",
+    "date": "2016-05-21",
+    "date_display": "21/05/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "XSKT Cần Thơ",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 8,
+        "extra_minute": null,
+        "minute_display": "8'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 24,
+        "extra_minute": null,
+        "minute_display": "24'",
+        "type": "goal",
+        "player_name": "George Bisan",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 36,
+        "extra_minute": null,
+        "minute_display": "36'",
+        "type": "goal",
+        "player_name": "Patiyo Tambwe",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/can-tho-Uq2wwQaQ/than-quang-ninh-SfHU1dkt/?mid=0KQDjZKP",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-hhzctkcI",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 12",
+    "date": "2016-06-19",
+    "date_display": "19/06/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 29,
+        "extra_minute": null,
+        "minute_display": "29'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "own_goal",
+        "player_name": "Dương V. Hoa",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 89,
+        "extra_minute": null,
+        "minute_display": "89'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=hhzctkcI",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-pQuDnQJi",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 13",
+    "date": "2016-06-25",
+    "date_display": "25/06/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Long An",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 37,
+        "extra_minute": null,
+        "minute_display": "37'",
+        "type": "penalty",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 55,
+        "extra_minute": null,
+        "minute_display": "55'",
+        "type": "goal",
+        "player_name": "Kisekka H.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 69,
+        "extra_minute": null,
+        "minute_display": "69'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 84,
+        "extra_minute": null,
+        "minute_display": "84'",
+        "type": "red_card",
+        "player_name": "Trần Vũ Phương Tâm",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/long-an-40Z46ke6/than-quang-ninh-SfHU1dkt/?mid=pQuDnQJi",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-vmH8y0Bj",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 14",
+    "date": "2016-07-03",
+    "date_display": "03/07/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sông Lam Nghệ An",
+    "score_tqn": 0,
+    "score_opp": 4,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 47,
+        "extra_minute": null,
+        "minute_display": "47'",
+        "type": "goal",
+        "player_name": "Hồ Tuấn Tài",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 53,
+        "extra_minute": null,
+        "minute_display": "53'",
+        "type": "goal",
+        "player_name": "Trần Phi Sơn",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 57,
+        "extra_minute": null,
+        "minute_display": "57'",
+        "type": "goal",
+        "player_name": "Quế Ngọc Hải",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 75,
+        "extra_minute": null,
+        "minute_display": "75'",
+        "type": "goal",
+        "player_name": "Hồ Tuấn Tài",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/song-lam-nghe-an-UBWx5muP/than-quang-ninh-SfHU1dkt/?mid=vmH8y0Bj",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-dloGfuIS",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 15",
+    "date": "2016-07-09",
+    "date_display": "09/07/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "SHB Đà Nẵng",
+    "score_tqn": 3,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 18,
+        "extra_minute": null,
+        "minute_display": "18'",
+        "type": "goal",
+        "player_name": "Phan Đức Lễ",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 31,
+        "extra_minute": null,
+        "minute_display": "31'",
+        "type": "goal",
+        "player_name": "Đỗ Merlo",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 66,
+        "extra_minute": null,
+        "minute_display": "66'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 67,
+        "extra_minute": null,
+        "minute_display": "67'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 73,
+        "extra_minute": null,
+        "minute_display": "73'",
+        "type": "red_card",
+        "player_name": "Nguyễn Huy Cường",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 89,
+        "extra_minute": null,
+        "minute_display": "89'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 5,
+        "minute_display": "90+5'",
+        "type": "red_card",
+        "player_name": "Lê Tuấn Tú",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/da-nang-AmLfEgYJ/than-quang-ninh-SfHU1dkt/?mid=dloGfuIS",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-GhItB029",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 16",
+    "date": "2016-07-16",
+    "date_display": "16/07/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Becamex Bình Dương",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 3,
+        "extra_minute": null,
+        "minute_display": "3'",
+        "type": "goal",
+        "player_name": "Firer I.",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/becamex-hcmc-hS84kAeJ/than-quang-ninh-SfHU1dkt/?mid=GhItB029",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-EaCKMc1L",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 17",
+    "date": "2016-07-24",
+    "date_display": "24/07/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Long An",
+    "score_tqn": 2,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 51,
+        "extra_minute": null,
+        "minute_display": "51'",
+        "type": "goal",
+        "player_name": "Geoffrey Kizito",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "goal",
+        "player_name": "Kisekka H.",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 78,
+        "extra_minute": null,
+        "minute_display": "78'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/long-an-40Z46ke6/than-quang-ninh-SfHU1dkt/?mid=EaCKMc1L",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-zXe3EZ81",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 18",
+    "date": "2016-07-31",
+    "date_display": "31/07/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hải Phòng",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 32,
+        "extra_minute": null,
+        "minute_display": "32'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 47,
+        "extra_minute": null,
+        "minute_display": "47'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 68,
+        "extra_minute": null,
+        "minute_display": "68'",
+        "type": "red_card",
+        "player_name": "Errol Stevens",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 2,
+        "minute_display": "90+2'",
+        "type": "goal",
+        "player_name": "Lê Văn Thắng",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 4,
+        "minute_display": "90+4'",
+        "type": "goal",
+        "player_name": "Bùi Văn Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hai-phong-W2JuAXes/than-quang-ninh-SfHU1dkt/?mid=zXe3EZ81",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-fHhzHSUa",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 19",
+    "date": "2016-08-07",
+    "date_display": "07/08/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Đồng Tháp",
+    "score_tqn": 1,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 46,
+        "extra_minute": null,
+        "minute_display": "46'",
+        "type": "goal",
+        "player_name": "Trịnh Hoài Nam",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 71,
+        "extra_minute": null,
+        "minute_display": "71'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/aurora-saigon-united-lvKbDDmQ/than-quang-ninh-SfHU1dkt/?mid=fHhzHSUa",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-xEmYyU6P",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 20",
+    "date": "2016-08-12",
+    "date_display": "12/08/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sài Gòn FC",
+    "score_tqn": 0,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/sai-gon-fc-Or0nwR8g/than-quang-ninh-SfHU1dkt/?mid=xEmYyU6P",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-EulrpRbn",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 21",
+    "date": "2016-08-17",
+    "date_display": "17/08/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Quảng Nam",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 83,
+        "extra_minute": null,
+        "minute_display": "83'",
+        "type": "goal",
+        "player_name": "Nguyễn Hải Huy",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": null,
+        "minute_display": "90'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/quang-nam-4tCene93/than-quang-ninh-SfHU1dkt/?mid=EulrpRbn",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-4UtesPr5",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 22",
+    "date": "2016-08-21",
+    "date_display": "21/08/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "XSKT Cần Thơ",
+    "score_tqn": 2,
+    "score_opp": 0,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 61,
+        "extra_minute": null,
+        "minute_display": "61'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 80,
+        "extra_minute": null,
+        "minute_display": "80'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": null,
+        "minute_display": "90'",
+        "type": "red_card",
+        "player_name": "Bùi Văn Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": null,
+        "minute_display": "90'",
+        "type": "red_card",
+        "player_name": "Trần Chí Công",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/can-tho-Uq2wwQaQ/than-quang-ninh-SfHU1dkt/?mid=4UtesPr5",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-CGLwhtcN",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 23",
+    "date": "2016-08-28",
+    "date_display": "28/08/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hoàng Anh Gia Lai",
+    "score_tqn": 3,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "W",
+    "note": null,
+    "events": [
+      {
+        "minute": 31,
+        "extra_minute": null,
+        "minute_display": "31'",
+        "type": "goal",
+        "player_name": "Nghiêm Xuân Tú",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 39,
+        "extra_minute": null,
+        "minute_display": "39'",
+        "type": "goal",
+        "player_name": "Mạc Hồng Quân",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 70,
+        "extra_minute": null,
+        "minute_display": "70'",
+        "type": "goal",
+        "player_name": "Rod Dyachenko",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Toàn",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/gia-lai-4GHm8BQg/than-quang-ninh-SfHU1dkt/?mid=CGLwhtcN",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-hfBqKRbI",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 24",
+    "date": "2016-09-04",
+    "date_display": "04/09/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Thanh Hóa",
+    "score_tqn": 2,
+    "score_opp": 2,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "D",
+    "note": null,
+    "events": [
+      {
+        "minute": 40,
+        "extra_minute": null,
+        "minute_display": "40'",
+        "type": "goal",
+        "player_name": "Pape Omar Faye",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 56,
+        "extra_minute": null,
+        "minute_display": "56'",
+        "type": "red_card",
+        "player_name": "Đào Văn Phong",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 58,
+        "extra_minute": null,
+        "minute_display": "58'",
+        "type": "goal",
+        "player_name": "Vũ Minh Tuấn",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 80,
+        "extra_minute": null,
+        "minute_display": "80'",
+        "type": "red_card",
+        "player_name": "Mai Tiến Thành",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 86,
+        "extra_minute": null,
+        "minute_display": "86'",
+        "type": "goal",
+        "player_name": "Bùi Văn Hiếu",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 4,
+        "minute_display": "90+4'",
+        "type": "goal",
+        "player_name": "Sunday Emmanuel",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/than-quang-ninh-SfHU1dkt/thanh-hoa-b5Rh9ait/?mid=hfBqKRbI",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-4Yv2x9En",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 25",
+    "date": "2016-09-11",
+    "date_display": "11/09/2016",
+    "stadium": "SVĐ Cẩm Phả",
+    "attendance": null,
+    "referee": null,
+    "is_home": true,
+    "opponent": "Hà Nội FC",
+    "score_tqn": 0,
+    "score_opp": 1,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 72,
+        "extra_minute": null,
+        "minute_display": "72'",
+        "type": "red_card",
+        "player_name": "Nguyễn Xuân Hùng",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 90,
+        "extra_minute": null,
+        "minute_display": "90'",
+        "type": "red_card",
+        "player_name": "Phạm Thành Lương",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 2,
+        "minute_display": "90+2'",
+        "type": "goal",
+        "player_name": "Nguyễn Văn Quyết",
+        "assist_by": null,
+        "team": "OPP"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/hanoi-fc-x2LRDuqP/than-quang-ninh-SfHU1dkt/?mid=4Yv2x9En",
+      "last_checked": "2026-12-02"
+    }
+  },
+  {
+    "id": "2016-VL1-SQrVVOcU",
+    "season": 2016,
+    "competition": "V.League 1",
+    "stage": "V.League 1",
+    "round": "Vòng 26",
+    "date": "2016-09-18",
+    "date_display": "18/09/2016",
+    "stadium": null,
+    "attendance": null,
+    "referee": null,
+    "is_home": false,
+    "opponent": "Sanna Khánh Hòa BVN",
+    "score_tqn": 1,
+    "score_opp": 3,
+    "halftime_score": null,
+    "penalty_score": null,
+    "result": "L",
+    "note": null,
+    "events": [
+      {
+        "minute": 27,
+        "extra_minute": null,
+        "minute_display": "27'",
+        "type": "goal",
+        "player_name": "Uche Iheruome",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 82,
+        "extra_minute": null,
+        "minute_display": "82'",
+        "type": "goal",
+        "player_name": "Ngô Đức Thắng",
+        "assist_by": null,
+        "team": "TQN"
+      },
+      {
+        "minute": 84,
+        "extra_minute": null,
+        "minute_display": "84'",
+        "type": "goal",
+        "player_name": "Cao Văn Triển",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 3,
+        "minute_display": "90+3'",
+        "type": "goal",
+        "player_name": "Chaher Zarour",
+        "assist_by": null,
+        "team": "OPP"
+      },
+      {
+        "minute": 90,
+        "extra_minute": 4,
+        "minute_display": "90+4'",
+        "type": "red_card",
+        "player_name": "Trịnh Hoa Hùng",
+        "assist_by": null,
+        "team": "TQN"
+      }
+    ],
+    "stats": null,
+    "source": {
+      "verified": true,
+      "source_name": "Flashscore.vn",
+      "source_url": "https://www.flashscore.vn/trandau/bong-da/khanh-hoa-Myp07Vu0/than-quang-ninh-SfHU1dkt/?mid=SQrVVOcU",
+      "last_checked": "2026-12-02"
+    }
+  }
+]

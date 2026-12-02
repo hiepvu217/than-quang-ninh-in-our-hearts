@@ -39,7 +39,7 @@ export default function Navbar({ activeTab, onSelectTab }) {
               </span>
             </div>
             <p className="text-[11px] font-medium tracking-wide text-gray-400">
-              Bách khoa toàn thư &amp; Bảo tàng số Vùng Mỏ
+              Mãi mãi một tình yêu
             </p>
           </div>
         </button>

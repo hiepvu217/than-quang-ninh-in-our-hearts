@@ -35,7 +35,7 @@ export default function TimelineSection() {
         </h2>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-gray-300">
           Từ những bước chạy đầu tiên của Đội bóng đá Thanh niên Hồng Quảng năm 1956 đến ánh đèn rực
-          sáng trên Chảo lửa Cẩm Phả tại V.League 1 và dấu ấn khép lại năm 2021.
+          sáng trên SVĐ Cẩm Phả tại V.League 1 và dấu ấn khép lại năm 2021.
         </p>
 
         {/* Era Filters */}

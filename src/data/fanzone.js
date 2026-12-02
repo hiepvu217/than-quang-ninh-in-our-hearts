@@ -75,7 +75,7 @@ export const FANZONE_VIDEOS = [
     matchDate: '2016-09-24',
     matchComp: 'Cúp Quốc gia',
     description:
-      'Trận chung kết lượt đi nghẹt thở 8 bàn thắng trên Chảo lửa Cẩm Phả với cú đúp của Nguyễn Hải Huy và Vũ Minh Tuấn (tạo đà trước khi thắng 2–1 ở Hàng Đẫy để vô địch).',
+      'Trận chung kết lượt đi nghẹt thở 8 bàn thắng trên SVĐ Cẩm Phả với cú đúp của Nguyễn Hải Huy và Vũ Minh Tuấn (tạo đà trước khi thắng 2–1 ở Hàng Đẫy để vô địch).',
     youtubeId: 'jbquhq2UVdk',
     oembedTitle: 'THAN QUẢNG NINH VS HÀ NỘI T&T - CK CÚP QG 2016 | FULL',
     channelName: 'VPF Media',
@@ -204,7 +204,7 @@ export const FANZONE_VIDEOS = [
     matchDate: '2018-07-08',
     matchComp: 'V.League 1',
     description:
-      'Chiến thắng tưng bừng 5–1 tại Chảo lửa Cẩm Phả ngày 08/07/2018 với cú hat-trick của Eydison.',
+      'Chiến thắng tưng bừng 5–1 tại SVĐ Cẩm Phả ngày 08/07/2018 với cú hat-trick của Eydison.',
     youtubeId: 'gvT2iFKdVCM',
     oembedTitle: 'Highlights | Than Quảng Ninh - XSKT Cần Thơ | "Đại tiệc bàn thắng" trên SVĐ Cẩm Phả | TQN Official',
     channelName: 'Than Quang Ninh Official',
@@ -236,7 +236,7 @@ export const FANZONE_VIDEOS = [
     matchDate: null,
     matchComp: null,
     description:
-      'Khoảnh khắc ăn mừng kiểu Viking rực lửa của hàng vạn khán giả Quảng Ninh cùng các cầu thủ ngay tại Chảo lửa Cẩm Phả.',
+      'Khoảnh khắc ăn mừng kiểu Viking rực lửa của hàng vạn khán giả Quảng Ninh cùng các cầu thủ ngay tại SVĐ Cẩm Phả.',
     youtubeId: 'gGYQaq388hA',
     oembedTitle: 'Màn Vking dậy sóng SVĐ Cẩm Phả | Những hình ảnh cảm xúc sau chiến thắng trước Sài Gòn | TQN OFFICIAL',
     channelName: 'Than Quang Ninh Official',

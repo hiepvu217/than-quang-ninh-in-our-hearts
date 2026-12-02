@@ -120,7 +120,7 @@ export const HISTORICAL_TIMELINE = [
   },
   {
     year: '2014 – 2015',
-    era: 'Bùng nổ Chảo lửa Cẩm Phả',
+    era: 'Bùng nổ SVĐ Cẩm Phả',
     title: 'Hiện tượng V.League & Hội CĐV cuồng nhiệt nhất Việt Nam',
     summary:
       'Ngay mùa đầu tiên tại V.League 1 (2014), Than Quảng Ninh thi đấu bùng nổ và cán đích hạng 6, tiếp tục xếp hạng 4 mùa 2015 dưới thời HLV Phạm Như Thuần. Khán đài sân Cẩm Phả luôn chật kín sắc xanh.',

@@ -100,7 +100,7 @@ export default function HomeAndTrophies({
             </div>
             <div className="mt-4 text-center">
               <p className="font-display text-sm font-bold tracking-widest text-[#F3D97E] uppercase">
-                Chảo Lửa Cẩm Phả
+                SVĐ Cẩm Phả
               </p>
               <p className="text-xs text-gray-400">Quảng Ninh, Việt Nam</p>
             </div>
@@ -329,7 +329,7 @@ export default function HomeAndTrophies({
           <div className="mb-5 flex items-center gap-2">
             <Flame className="h-5 w-5 text-[#D4AF37]" />
             <h2 className="font-display text-2xl font-extrabold tracking-wide text-white uppercase">
-              Những Trận Cầu Kinh Điển Tại Chảo Lửa Cẩm Phả
+              Những Trận Cầu Kinh Điển Tại SVĐ Cẩm Phả
             </h2>
           </div>
 

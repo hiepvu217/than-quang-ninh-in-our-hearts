@@ -83,7 +83,7 @@ export default function FanZoneSection({ onSelectMatch }) {
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-gray-300">
           Lắng nghe lại những giai điệu truyền thống gắn bó với Hội CĐV Bóng đá Quảng Ninh và sống
-          lại các khoảnh khắc lịch sử tại Chảo lửa Cẩm Phả, Hàng Đẫy và đấu trường AFC Cup.
+          lại các khoảnh khắc lịch sử tại SVĐ Cẩm Phả, Hàng Đẫy và đấu trường AFC Cup.
         </p>
       </div>
 

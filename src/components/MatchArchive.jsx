@@ -8,7 +8,6 @@ import {
   Calendar,
   ChevronRight,
   Database,
-  ShieldCheck,
   Trophy,
 } from 'lucide-react';
 import {
@@ -115,11 +114,7 @@ export default function MatchArchive({
       <div className="rounded-3xl border border-white/10 bg-gradient-to-r from-[#003399]/35 via-[#16181D] to-[#121212] p-6 sm:p-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-300">
-              <ShieldCheck className="h-3.5 w-3.5" />
-              <span>Dữ liệu thật 100% từ Flashscore.vn (2008 – 2021) • 6 Đấu trường</span>
-            </div>
-            <h2 className="mt-3 font-display text-3xl font-extrabold tracking-wide text-white uppercase sm:text-4xl">
+            <h2 className="font-display text-3xl font-extrabold tracking-wide text-white uppercase sm:text-4xl">
               Kho Dữ Liệu Trận Đấu Toàn Diện ({ALL_COMPETITION_MATCHES.length} Trận)
             </h2>
             <p className="mt-1.5 text-sm text-gray-300">

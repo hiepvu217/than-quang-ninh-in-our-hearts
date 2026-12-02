@@ -1,6 +1,5 @@
 import React, { useEffect } from 'react';
 import { X, Calendar, Globe, Hash, ArrowUpRight, Info, Ruler, AlertTriangle } from 'lucide-react';
-import VerifiedBadge from './VerifiedBadge';
 import PlayerAvatar from './PlayerAvatar';
 import { POSITION_META, formatDateVi, formatNullableNum } from '../utils/vietnamese';
 
@@ -351,11 +350,6 @@ export default function PlayerProfileModal({ player, onClose, onViewPlayerMatche
               </ul>
             </div>
           )}
-
-          <VerifiedBadge
-            source={player.source}
-            note="Quy ước minh bạch: dấu “—” là chưa có nguồn; “Chưa đủ” là mới có số liệu 0 ở một vài mùa; dấu “+” (VD: 266'+) là tổng tối thiểu tính trên các mùa đã có biên bản đầy đủ."
-          />
         </div>
       </div>
     </div>

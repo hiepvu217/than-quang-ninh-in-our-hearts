@@ -3,8 +3,6 @@ import {
   X,
   Calendar,
   MapPin,
-  ShieldCheck,
-  ExternalLink,
   UserCheck,
   Users,
   AlertCircle,
@@ -320,29 +318,6 @@ export default function MatchCenterModal({ match, onClose }) {
             </div>
           )}
 
-          {/* Source Verification Footer */}
-          {match.source && (
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/20 bg-emerald-500/5 px-4 py-3 text-xs">
-              <div className="flex items-center gap-2 text-emerald-300">
-                <ShieldCheck className="h-4 w-4 shrink-0" />
-                <span>
-                  Dữ liệu xác thực 100% từ <strong>{match.source.source_name}</strong>
-                  {match.source.last_checked ? ` • Kiểm chứng ngày ${match.source.last_checked}` : ''}
-                </span>
-              </div>
-              {match.source.source_url && (
-                <a
-                  href={match.source.source_url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1 font-semibold text-[#F3D97E] underline-offset-2 hover:underline"
-                >
-                  Xem nguồn gốc
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-              )}
-            </div>
-          )}
         </div>
       </div>
     </div>

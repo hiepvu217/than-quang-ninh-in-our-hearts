@@ -1,6 +1,5 @@
 import React, { useEffect } from 'react';
 import { X, Trophy, Calendar, Globe, Award, AlertTriangle } from 'lucide-react';
-import VerifiedBadge from './VerifiedBadge';
 import PlayerAvatar from './PlayerAvatar';
 import { formatDateVi } from '../utils/vietnamese';
 
@@ -295,11 +294,6 @@ export default function CoachProfileModal({ coach, onClose }) {
               </ul>
             </div>
           )}
-
-          <VerifiedBadge
-            source={coach.source}
-            note="Toàn bộ 357 trận chính thức (2008–2021) từ Kho Dữ liệu được đối chiếu theo mốc ngày bổ nhiệm và kết thúc nhiệm kỳ xác thực."
-          />
         </div>
       </div>
     </div>

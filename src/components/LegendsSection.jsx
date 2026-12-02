@@ -5,7 +5,6 @@ import {
   Trophy,
   Search,
   RotateCcw,
-  ShieldCheck,
   Award,
   ChevronRight,
   Star,
@@ -17,7 +16,6 @@ import playersData from '../data/players.json';
 import coachesData from '../data/coaches.json';
 import PlayerProfileModal from './PlayerProfileModal';
 import CoachProfileModal from './CoachProfileModal';
-import VerifiedBadge from './VerifiedBadge';
 import PlayerAvatar from './PlayerAvatar';
 import {
   normalizeViSearch,
@@ -248,11 +246,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
       <div className="rounded-3xl border border-white/10 bg-gradient-to-r from-[#003399]/35 via-[#16181D] to-[#121212] p-6 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-300">
-              <ShieldCheck className="h-3.5 w-3.5" />
-              <span>Đối chiếu chéo VPF.vn, Transfermarkt, Wikipedia, Báo Quảng Ninh &amp; 363 trận Flashscore</span>
-            </div>
-            <h2 className="mt-3 font-display text-3xl font-extrabold tracking-wide text-white uppercase sm:text-4xl">
+            <h2 className="font-display text-3xl font-extrabold tracking-wide text-white uppercase sm:text-4xl">
               Kho Dữ Liệu Cầu Thủ &amp; Huấn Luyện Viên (1956 – 2021)
             </h2>
             <p className="mt-2 max-w-3xl text-sm text-gray-300">
@@ -710,8 +704,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
                     )}
                   </div>
 
-                  <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-3.5">
-                    <VerifiedBadge source={coach.source} compact />
+                  <div className="mt-5 flex items-center justify-end border-t border-white/10 pt-3.5">
                     <span className="inline-flex items-center gap-1 text-xs font-semibold text-blue-300 group-hover:text-[#F3D97E]">
                       <span>Xem bảng từng mùa</span>
                       <ChevronRight className="h-4 w-4" />
@@ -738,7 +731,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
                       Top Ghi Bàn Mọi Thời Đại
                     </h3>
                     <p className="text-[11px] text-blue-200">
-                      Tổng hợp mọi đấu trường xác thực (V.League 1/2, Cúp QG, Siêu Cúp, AFC Cup)
+                      Tổng hợp mọi đấu trường (V.League 1/2, Cúp QG, Siêu Cúp, AFC Cup)
                     </p>
                   </div>
                 </div>
@@ -801,7 +794,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
                       Top Kiến Tạo Hàng Đầu (2017–2021)
                     </h3>
                     <p className="text-[11px] text-blue-200">
-                      Tính trên các mùa có dữ liệu kiến tạo xác thực (AFC Cup &amp; V.League 2019–2021)
+                      Tính trên các mùa có thống kê kiến tạo (AFC Cup &amp; V.League 2019–2021)
                     </p>
                   </div>
                 </div>
@@ -864,7 +857,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
                       Ra Sân Nhiều Nhất Mọi Thời Đại
                     </h3>
                     <p className="text-[11px] text-blue-200">
-                      Tổng hợp số trận xác thực tại CLB (Wikipedia, VPF &amp; Transfermarkt)
+                      Tổng hợp số trận ra sân tại CLB
                     </p>
                   </div>
                 </div>
@@ -969,15 +962,6 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
               </div>
             </section>
           </div>
-
-          <VerifiedBadge
-            source={{
-              verified: true,
-              source_name: 'Flashscore.vn, VPF.vn, Transfermarkt & Wikipedia',
-              source_url: 'https://www.transfermarkt.com/than-quang-ninh-fc/kader/verein/36046',
-            }}
-            note="Mọi bảng xếp hạng được tính tự động từ /src/data/players.json; dấu '+' thể hiện tổng tối thiểu trên các mùa đã có biên bản đầy đủ."
-          />
         </div>
       )}
 

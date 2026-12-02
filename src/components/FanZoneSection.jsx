@@ -7,7 +7,6 @@ import {
   Music,
   Sparkles,
   FileSpreadsheet,
-  ShieldCheck,
   Info,
 } from 'lucide-react';
 import { FANZONE_SONGS, FANZONE_VIDEOS } from '../data/fanzone';
@@ -80,11 +79,7 @@ export default function FanZoneSection({ onSelectMatch }) {
     <div className="space-y-12">
       {/* Header */}
       <div className="rounded-3xl border border-white/10 bg-gradient-to-r from-[#003399]/35 via-[#16181D] to-[#121212] p-6 sm:p-8">
-        <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-300">
-          <ShieldCheck className="h-3.5 w-3.5" />
-          <span>Tư liệu âm nhạc &amp; video thật 100% đã xác thực qua YouTube</span>
-        </div>
-        <h2 className="mt-3 font-display text-3xl font-extrabold tracking-wide text-white uppercase sm:text-4xl">
+        <h2 className="font-display text-3xl font-extrabold tracking-wide text-white uppercase sm:text-4xl">
           Góc Khán Đài — Nhạc Truyền Thống &amp; Video Kinh Điển
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-gray-300">
@@ -258,7 +253,7 @@ export default function FanZoneSection({ onSelectMatch }) {
                       type="button"
                       onClick={() => onSelectMatch(linkedMatch)}
                       className="inline-flex items-center gap-1 rounded-xl border border-[#D4AF37]/40 bg-[#121212] px-3 py-2 text-xs font-semibold text-[#F3D97E] transition hover:bg-[#D4AF37] hover:text-[#121212]"
-                      title="Xem dữ liệu thật trận đấu này trong Match Center"
+                      title="Xem chi tiết trận đấu này trong Match Center"
                     >
                       <FileSpreadsheet className="h-3.5 w-3.5" />
                       <span>Match Center</span>

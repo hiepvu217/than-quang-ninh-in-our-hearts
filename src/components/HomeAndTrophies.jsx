@@ -4,7 +4,6 @@ import {
   ArrowRight,
   Database,
   Clock,
-  ShieldCheck,
   Flame,
   Calendar,
   ChevronRight,
@@ -51,11 +50,6 @@ export default function HomeAndTrophies({
 
         <div className="relative z-10 grid items-center gap-10 lg:grid-cols-[1.25fr_auto]">
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-[#F3D97E] uppercase">
-              <ShieldCheck className="h-4 w-4 text-[#D4AF37]" />
-              <span>Bảo tàng số &amp; Dữ liệu V.League 1 xác thực 100%</span>
-            </div>
-
             <div className="space-y-3">
               <h1 className="font-display text-4xl font-extrabold tracking-tight text-white uppercase sm:text-5xl lg:text-6xl">
                 CLB Bóng Đá{' '}
@@ -118,15 +112,12 @@ export default function HomeAndTrophies({
         <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
           <div>
             <p className="text-xs font-semibold tracking-widest text-[#D4AF37] uppercase">
-              Tổng hợp dữ liệu thật 2008 – 2021
+              Tổng hợp giai đoạn 2008 – 2021
             </p>
             <h2 className="font-display text-2xl font-extrabold tracking-wide text-white uppercase sm:text-3xl">
               Toàn Cảnh 6 Đấu Trường (V.League 1, V.League 2, Cúp QG, Siêu Cúp, AFC Cup)
             </h2>
           </div>
-          <span className="text-xs text-gray-400">
-            Tính toán trực tiếp từ 363 trận xác thực trên Flashscore.vn
-          </span>
         </div>
 
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
@@ -136,7 +127,7 @@ export default function HomeAndTrophies({
             { label: 'Trận Hòa', value: allTime.draws, sub: 'Chia điểm', accent: 'text-[#F3D97E]' },
             { label: 'Thất bại', value: allTime.losses, sub: 'Tổng trận thua', accent: 'text-rose-400' },
             { label: 'Bàn thắng', value: allTime.goalsFor, sub: `Thủng lưới ${allTime.goalsAgainst}`, accent: 'text-blue-300' },
-            { label: 'Sự kiện xác thực', value: allTime.totalEvents, sub: 'Bàn thắng & Thẻ đỏ', accent: 'text-[#D4AF37]' },
+            { label: 'Sự kiện trận đấu', value: allTime.totalEvents, sub: 'Bàn thắng & Thẻ đỏ', accent: 'text-[#D4AF37]' },
           ].map((stat) => (
             <div key={stat.label} className="miner-card rounded-2xl p-4">
               <p className="text-[11px] font-medium tracking-wider text-gray-400 uppercase">

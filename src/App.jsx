@@ -100,11 +100,10 @@ export default function App() {
             <ClubCrest className="h-9 w-8" />
             <div>
               <p className="font-display text-sm font-bold tracking-wider text-white uppercase">
-                Bách khoa toàn thư &amp; Bảo tàng số CLB Than Quảng Ninh (1956 – 2021)
+                Than Quảng Ninh - Vùng trời ký ức (1956 – 2021)
               </p>
               <p className="text-xs text-gray-400">
-                363 trận đấu xác thực trên 6 đấu trường (2008–2021) từ Flashscore.vn/Wikipedia &amp;
-                119 hồ sơ cầu thủ (1956–2021) • Mọi chỉ số chưa có nguồn đều ghi chú minh bạch.
+                HiepVu217
               </p>
             </div>
           </div>

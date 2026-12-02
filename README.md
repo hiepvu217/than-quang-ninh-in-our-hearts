@@ -17,14 +17,14 @@ Dự án lưu trữ, số hóa và tái hiện lịch sử **CLB Bóng đá Than
 | Hạng mục | Số liệu | Phạm vi & Nguồn đối chiếu |
 | --- | ---: | --- |
 | **Trận đấu** | **363** | 6 giải đấu: V.League 1 (`185`), V.League 2 (`140`), Cúp Quốc gia (`24`), Siêu Cúp Quốc gia (`1`), AFC Cup (`7`), Giao hữu CLB (`6`) |
-| **Cầu thủ** | **156** | Bao gồm các thế hệ lịch sử `1956–2007`, đội hình Hạng Nhất `2009–2013` và toàn bộ đội hình V.League 1 `2014–2021` (`280/280` bàn thắng khớp kho trận đấu) |
+| **Cầu thủ** | **175** | Bao gồm các thế hệ lịch sử `1956–2007`, đội hình Hạng Nhất `2008–2013` và toàn bộ đội hình V.League 1 `2014–2021` (`280/280` bàn thắng khớp kho trận đấu) |
 | **Huấn luyện viên** | **5 giai đoạn** | Phủ trọn `357/357` trận đấu chính thức giai đoạn `2008–2021` (Đinh Cao Nghĩa, Phan Thanh Hùng, Hoàng Thọ, Phạm Như Thuần) |
 | **Góc Khán đài** | **15 video** | 3 ca khúc truyền thống vùng Mỏ &amp; Hội CĐV + 12 video trận đấu kinh điển đã kiểm tra oEmbed YouTube HTTP 200 |
 
 ## Nguyên tắc minh bạch dữ liệu
 
 - Mọi chỉ số trận đấu, cầu thủ và HLV đều gắn nguồn kiểm chứng (`source`).
-- Chỉ số nào chưa có tư liệu số hóa (như số phút thi đấu, kiến tạo hoặc thẻ phạt ở các mùa cũ trước V.League 1) **được giữ `null`** và hiển thị trạng thái **`Chưa đủ`** hoặc **`số+`** thay vì tự động cộng ra số `0` giả.
+- Chỉ số nào chưa có tư liệu số hóa (như số phút thi đấu, kiến tạo hoặc thẻ phạt ở các mùa cũ trước V.League 1) **được giữ `null`** và hiển thị trạng thái **`—`** hoặc **`số+`** thay vì tự động cộng ra số `0` giả.
 - Các tư liệu hình ảnh/video chưa xác thực được nguồn công khai hợp lệ đều được ghi rõ lý do thiếu (`missing_data_notes`, `missingVideoReason`).
 
 ## Công nghệ sử dụng
@@ -52,5 +52,5 @@ python scripts/verify_all_integrity.py
 
 ## Quy trình CI/CD (GitHub + Vercel)
 
-1. Mỗi lần `git push` hoặc mở Pull Request lên nhánh `main`, workflow [ci.yml](./.github/workflows/ci.yml) sẽ tự động cài đặt dependencies, chạy `npm run build` và đối chiếu toàn bộ `363` trận đấu, `156` cầu thủ, `5` giai đoạn HLV cùng tài nguyên tĩnh trong `dist/`.
+1. Mỗi lần `git push` hoặc mở Pull Request lên nhánh `main`, workflow [ci.yml](./.github/workflows/ci.yml) sẽ tự động cài đặt dependencies, chạy `npm run build` và đối chiếu toàn bộ `363` trận đấu, `175` cầu thủ, `5` giai đoạn HLV cùng tài nguyên tĩnh trong `dist/`.
 2. Khi kết nối repository với **Vercel**, mọi commit mới trên `main` sẽ tự động được build bằng Vite (`npm run build`) và phát hành ra link công khai (`outputDirectory: dist`).

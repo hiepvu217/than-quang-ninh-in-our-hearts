@@ -428,6 +428,26 @@
     "bio_note": "Nhạc trưởng đất Mỏ gắn bó trọn vẹn cả 8 mùa giải V.League 1 (2014–2021) của CLB Than Quảng Ninh.",
     "seasons_stats": [
       {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
         "season": 2010,
         "competition": "V.League 2",
         "appearances": null,
@@ -589,7 +609,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 12,
+      "seasons_count": 14,
       "appearances": 258,
       "goals": 34,
       "assists": 7,
@@ -612,37 +632,37 @@
       "appearances": {
         "status": "career_total_only",
         "known_rows": 5,
-        "total_rows": 16
+        "total_rows": 18
       },
       "goals": {
         "status": "partial",
-        "known_rows": 12,
-        "total_rows": 16
+        "known_rows": 14,
+        "total_rows": 18
       },
       "assists": {
         "status": "partial",
         "known_rows": 5,
-        "total_rows": 16
+        "total_rows": 18
       },
       "yellow_cards": {
         "status": "partial",
         "known_rows": 6,
-        "total_rows": 16
+        "total_rows": 18
       },
       "red_cards": {
         "status": "partial",
         "known_rows": 10,
-        "total_rows": 16
+        "total_rows": 18
       },
       "minutes_played": {
         "status": "partial",
         "known_rows": 5,
-        "total_rows": 16
+        "total_rows": 18
       }
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2008–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (12/16 dòng), kiến tạo (5/16 dòng), thẻ vàng (6/16 dòng), thẻ đỏ (10/16 dòng), phút thi đấu (5/16 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+      "Chỉ có số liệu một phần cho: bàn thắng (14/18 dòng), kiến tạo (5/18 dòng), thẻ vàng (6/18 dòng), thẻ đỏ (10/18 dòng), phút thi đấu (5/18 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1356,7 +1376,9 @@
     "is_foreign": true,
     "birth_date": "1988-10-06",
     "position": "FW",
-    "shirt_numbers": [],
+    "shirt_numbers": [
+      19
+    ],
     "years_at_club": "2007 – 2008",
     "photo_url": "https://vpf.vn/wp-content/uploads/2026/09/BHCMC_39_HoangVuOlaleyeSamson_VN001782-310x411.jpg",
     "bio_note": "Tiền đạo gốc Nigeria từng khởi đầu sự nghiệp bóng đá tại Việt Nam trong màu áo Than Quảng Ninh ở giải Hạng Nhất (2007–2008).",
@@ -1700,7 +1722,7 @@
       "source_name": "Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Christian_Nsi_Amougou"
     },
-    "appearances_note": "Mùa 2010 ghi 13 bàn (đồng Vua phá lưới Hạng Nhất Quốc gia 2010); chưa đủ biên bản V.League 2015",
+    "appearances_note": "Mùa 2010 ghi 13 bàn (đồng Vua phá lưới Hạng Nhất Quốc gia 2010)",
     "height_cm": null,
     "weight_kg": null,
     "era": "2002–2013 & 2014–2021",
@@ -1739,7 +1761,7 @@
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
-      "Tổng số trận ra sân ghi nhận theo: Mùa 2010 ghi 13 bàn (đồng Vua phá lưới Hạng Nhất Quốc gia 2010); chưa đủ biên bản V.League 2015; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
+      "Tổng số trận ra sân ghi nhận theo: Mùa 2010 ghi 13 bàn (đồng Vua phá lưới Hạng Nhất Quốc gia 2010); chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
       "Chỉ có số liệu một phần cho: thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
@@ -1978,6 +2000,179 @@
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, phút thi đấu.",
       "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng), thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+    ]
+  },
+  {
+    "id": "bui-van-hieu",
+    "full_name": "Bùi Văn Hiếu",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": "1989-10-02",
+    "position": "MF",
+    "shirt_numbers": [
+      8,
+      23
+    ],
+    "years_at_club": "2008 – 2018",
+    "photo_url": "https://vpf.vn/wp-content/uploads/2026/09/QNFC_6_BuiVanHieu_VN0000728-310x413.jpg",
+    "bio_note": "Tiền vệ bản địa gắn bó nhiều năm từ giải Hạng Nhất đến giai đoạn đầu V.League 1.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 2,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 1,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2010,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2011,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2015,
+        "competition": "V.League 1",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": 0,
+        "minutes_played": null
+      },
+      {
+        "season": 2016,
+        "competition": "V.League 1",
+        "appearances": null,
+        "goals": 2,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": 1,
+        "minutes_played": null
+      },
+      {
+        "season": 2016,
+        "competition": "Cúp Quốc gia",
+        "appearances": null,
+        "goals": 1,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2017,
+        "competition": "V.League 1",
+        "appearances": null,
+        "goals": 1,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": 0,
+        "minutes_played": null
+      },
+      {
+        "season": 2017,
+        "competition": "AFC Cup",
+        "appearances": 3,
+        "goals": 1,
+        "assists": 0,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "minutes_played": 153
+      },
+      {
+        "season": 2018,
+        "competition": "V.League 1",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": 0,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 8,
+      "appearances": 48,
+      "goals": 8,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": 1,
+      "minutes_played": 153,
+      "vleague1_goals": 3
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VPF.vn, Transfermarkt & Flashscore.vn",
+      "source_url": "https://www.transfermarkt.com/van-hieu-bui/profil/spieler/308165"
+    },
+    "appearances_note": "Giai đoạn V.League 1 2015–2018",
+    "height_cm": null,
+    "weight_kg": null,
+    "era": "2002–2013 & 2014–2021",
+    "birth_year": 1989,
+    "career_coverage": {
+      "appearances": {
+        "status": "career_total_only",
+        "known_rows": 1,
+        "total_rows": 10
+      },
+      "goals": {
+        "status": "partial",
+        "known_rows": 8,
+        "total_rows": 10
+      },
+      "assists": {
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 10
+      },
+      "yellow_cards": {
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 10
+      },
+      "red_cards": {
+        "status": "partial",
+        "known_rows": 5,
+        "total_rows": 10
+      },
+      "minutes_played": {
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 10
+      }
+    },
+    "missing_data_notes": [
+      "Tổng số trận ra sân ghi nhận theo: Giai đoạn V.League 1 2015–2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
+      "Chỉ có số liệu một phần cho: bàn thắng (8/10 dòng), kiến tạo (1/10 dòng), thẻ vàng (1/10 dòng), thẻ đỏ (5/10 dòng), phút thi đấu (1/10 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2386,7 +2581,7 @@
         "season": 2009,
         "competition": "V.League 2",
         "appearances": null,
-        "goals": null,
+        "goals": 0,
         "assists": null,
         "yellow_cards": null,
         "red_cards": null,
@@ -2471,7 +2666,7 @@
       },
       "goals": {
         "status": "partial",
-        "known_rows": 2,
+        "known_rows": 3,
         "total_rows": 6
       },
       "assists": {
@@ -2499,7 +2694,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (2/6 dòng), thẻ đỏ (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+      "Chỉ có số liệu một phần cho: bàn thắng (3/6 dòng), thẻ đỏ (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2645,22 +2840,42 @@
     ]
   },
   {
-    "id": "bui-van-hieu",
-    "full_name": "Bùi Văn Hiếu",
+    "id": "nguyen-manh-tuan-anh",
+    "full_name": "Nguyễn Mạnh Tuấn Anh",
     "nationality": "Việt Nam",
     "is_foreign": false,
-    "birth_date": "1989-10-02",
+    "birth_date": null,
     "position": "MF",
     "shirt_numbers": [
-      8,
-      23
+      21,
+      24
     ],
-    "years_at_club": "2009 – 2018",
-    "photo_url": "https://vpf.vn/wp-content/uploads/2026/09/QNFC_6_BuiVanHieu_VN0000728-310x413.jpg",
-    "bio_note": "Tiền vệ bản địa gắn bó nhiều năm từ giải Hạng Nhất đến giai đoạn đầu V.League 1.",
+    "years_at_club": "2008 – 2015",
+    "photo_url": null,
+    "bio_note": "Tiền vệ gắn bó lâu năm với Than Quảng Ninh giai đoạn 2008–2015 (không may gặp chấn thương nặng tại vòng 21 V.League 2014 trên SVĐ Cẩm Phả).",
     "seasons_stats": [
       {
-        "season": 2010,
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 3,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 2,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2013,
         "competition": "V.League 2",
         "appearances": null,
         "goals": null,
@@ -2670,13 +2885,13 @@
         "minutes_played": null
       },
       {
-        "season": 2011,
-        "competition": "V.League 2",
+        "season": 2014,
+        "competition": "V.League 1",
         "appearances": null,
-        "goals": null,
+        "goals": 0,
         "assists": null,
         "yellow_cards": null,
-        "red_cards": null,
+        "red_cards": 0,
         "minutes_played": null
       },
       {
@@ -2688,113 +2903,65 @@
         "yellow_cards": null,
         "red_cards": 0,
         "minutes_played": null
-      },
-      {
-        "season": 2016,
-        "competition": "V.League 1",
-        "appearances": null,
-        "goals": 2,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": 1,
-        "minutes_played": null
-      },
-      {
-        "season": 2016,
-        "competition": "Cúp Quốc gia",
-        "appearances": null,
-        "goals": 1,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2017,
-        "competition": "V.League 1",
-        "appearances": null,
-        "goals": 1,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": 0,
-        "minutes_played": null
-      },
-      {
-        "season": 2017,
-        "competition": "AFC Cup",
-        "appearances": 3,
-        "goals": 1,
-        "assists": 0,
-        "yellow_cards": 0,
-        "red_cards": 0,
-        "minutes_played": 153
-      },
-      {
-        "season": 2018,
-        "competition": "V.League 1",
-        "appearances": null,
-        "goals": 0,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": 0,
-        "minutes_played": null
       }
     ],
     "career_totals": {
-      "seasons_count": 6,
-      "appearances": 48,
+      "seasons_count": 5,
+      "appearances": null,
       "goals": 5,
       "assists": null,
       "yellow_cards": null,
-      "red_cards": 1,
-      "minutes_played": 153,
-      "vleague1_goals": 3
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
     },
     "source": {
       "verified": true,
-      "source_name": "VPF.vn, Transfermarkt & Flashscore.vn",
-      "source_url": "https://www.transfermarkt.com/van-hieu-bui/profil/spieler/308165"
+      "source_name": "Wikipedia",
+      "source_url": "https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh"
     },
-    "appearances_note": "Giai đoạn V.League 1 2015–2018",
     "height_cm": null,
     "weight_kg": null,
+    "appearances_note": null,
     "era": "2002–2013 & 2014–2021",
-    "birth_year": 1989,
+    "birth_year": null,
     "career_coverage": {
       "appearances": {
-        "status": "career_total_only",
-        "known_rows": 1,
-        "total_rows": 8
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
       },
       "goals": {
         "status": "partial",
-        "known_rows": 6,
-        "total_rows": 8
+        "known_rows": 4,
+        "total_rows": 5
       },
       "assists": {
-        "status": "partial",
-        "known_rows": 1,
-        "total_rows": 8
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
       },
       "yellow_cards": {
-        "status": "partial",
-        "known_rows": 1,
-        "total_rows": 8
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
       },
       "red_cards": {
         "status": "partial",
-        "known_rows": 5,
-        "total_rows": 8
+        "known_rows": 2,
+        "total_rows": 5
       },
       "minutes_played": {
-        "status": "partial",
-        "known_rows": 1,
-        "total_rows": 8
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
       }
     },
     "missing_data_notes": [
-      "Tổng số trận ra sân ghi nhận theo: Giai đoạn V.League 1 2015–2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (6/8 dòng), kiến tạo (1/8 dòng), thẻ vàng (1/8 dòng), thẻ đỏ (5/8 dòng), phút thi đấu (1/8 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (4/5 dòng), thẻ đỏ (2/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -3385,6 +3552,307 @@
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2014; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
       "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+    ]
+  },
+  {
+    "id": "ederson-luiz-lopes",
+    "full_name": "Ederson Luiz Lopes",
+    "nationality": "Brazil",
+    "is_foreign": true,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      21
+    ],
+    "years_at_club": "2009",
+    "photo_url": null,
+    "bio_note": "Ngoại binh người Brazil mang áo số 21 khoác áo Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2009, ghi 4 bàn thắng.",
+    "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 4,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 4,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/tong-hop-so-lieu-chuyen-mon-giai-hnqg-cup-sino-2009/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
+    "id": "le-dinh-tai",
+    "full_name": "Lê Đình Tài",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "MF",
+    "shirt_numbers": [
+      20
+    ],
+    "years_at_club": "2008 – 2012",
+    "photo_url": null,
+    "bio_note": "Cầu thủ đăng ký trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2010–2012).",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 3,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 1,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2010,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2011,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2012,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 5,
+      "appearances": null,
+      "goals": 4,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "Wikipedia",
+      "source_url": "https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
+      },
+      "goals": {
+        "status": "partial",
+        "known_rows": 2,
+        "total_rows": 5
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 5
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (2/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+    ]
+  },
+  {
+    "id": "nguyen-thanh-sang",
+    "full_name": "Nguyễn Thanh Sang",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "FW",
+    "shirt_numbers": [
+      9
+    ],
+    "years_at_club": "2008 – 2009",
+    "photo_url": null,
+    "bio_note": "Tiền đạo mang áo số 9 thi đấu nổi bật trên hàng công Than Quảng Ninh hai mùa giải Hạng Nhất Quốc gia 2008–2009 (ghi 2 bàn mỗi mùa tại giải).",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 2,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 2,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 2,
+      "appearances": null,
+      "goals": 4,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/tong-hop-so-lieu-chuyen-mon-giai-hnqg-cup-sino-2009/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 2,
+        "total_rows": 2
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
     ]
   },
   {
@@ -4188,6 +4656,316 @@
     "missing_data_notes": []
   },
   {
+    "id": "hoang-van-thanh",
+    "full_name": "Hoàng Văn Thành",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "MF",
+    "shirt_numbers": [
+      29
+    ],
+    "years_at_club": "2008 – 2014",
+    "photo_url": null,
+    "bio_note": "Tiền vệ mang áo số 29 gắn bó với Than Quảng Ninh từ giải Hạng Nhất Quốc gia (2008–2013) đến mùa V.League 1 đầu tiên (2014).",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 3,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2010,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2011,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2012,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2013,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2014,
+        "competition": "V.League 1",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": 0,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 7,
+      "appearances": null,
+      "goals": 3,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "Wikipedia",
+      "source_url": "https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013 & 2014–2021",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      },
+      "goals": {
+        "status": "partial",
+        "known_rows": 3,
+        "total_rows": 7
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      },
+      "red_cards": {
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 7
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (3/7 dòng), thẻ đỏ (1/7 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+    ]
+  },
+  {
+    "id": "rosas-f-daniel",
+    "full_name": "Rojas Fernando Daniel (Rosas F. Daniel)",
+    "nationality": "Argentina",
+    "is_foreign": true,
+    "birth_date": null,
+    "position": "FW",
+    "shirt_numbers": [
+      10
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Ngoại binh người Argentina mang áo số 10 thi đấu cho Than Quảng Ninh mùa giải Hạng Nhất Quốc gia 2008 (ghi 3 bàn, gồm cú hat-trick trong chiến thắng 6–3 trước Quân khu 4).",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 3,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 3,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/so-lieu-chuyen-mon-truoc-vong-26-giai-hnqg-anpha-petrol-2008/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
+    "id": "dinh-duc-nam",
+    "full_name": "Đinh Đức Nam",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "FW",
+    "shirt_numbers": [
+      27
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Tiền đạo mang áo số 27 của Than Quảng Ninh mùa giải Hạng Nhất Quốc gia 2008, ghi 3 bàn tại giải và 2 bàn tại Cúp Quốc gia 2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 3,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 3,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/so-lieu-chuyen-mon-truoc-vong-26-giai-hnqg-anpha-petrol-2008/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
     "id": "duong-van-khoa",
     "full_name": "Dương Văn Khoa",
     "nationality": "Việt Nam",
@@ -4716,6 +5494,90 @@
     "missing_data_notes": []
   },
   {
+    "id": "nguyen-canh-nam",
+    "full_name": "Nguyễn Cảnh Nam",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      2
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Cầu thủ mang áo số 2 của Than Quảng Ninh tại mùa giải 2008 (ghi 2 bàn ở Hạng Nhất Quốc gia và lập công tại Cúp Quốc gia 2008).",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 2,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 2,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/so-lieu-chuyen-mon-truoc-vong-26-giai-hnqg-anpha-petrol-2008/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
     "id": "nguyen-huy-cuong",
     "full_name": "Nguyễn Huy Cường",
     "nationality": "Việt Nam",
@@ -4730,6 +5592,16 @@
     "photo_url": "https://vpf.vn/wp-content/uploads/2018/12/Nguyen-Huy-Cuong_1425454887.jpg",
     "bio_note": null,
     "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -4842,7 +5714,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 9,
+      "seasons_count": 10,
       "appearances": 62,
       "goals": 1,
       "assists": null,
@@ -4865,37 +5737,37 @@
       "appearances": {
         "status": "career_total_only",
         "known_rows": 2,
-        "total_rows": 11
+        "total_rows": 12
       },
       "goals": {
         "status": "partial",
-        "known_rows": 9,
-        "total_rows": 11
+        "known_rows": 10,
+        "total_rows": 12
       },
       "assists": {
         "status": "partial",
         "known_rows": 2,
-        "total_rows": 11
+        "total_rows": 12
       },
       "yellow_cards": {
         "status": "partial",
         "known_rows": 3,
-        "total_rows": 11
+        "total_rows": 12
       },
       "red_cards": {
         "status": "partial",
         "known_rows": 8,
-        "total_rows": 11
+        "total_rows": 12
       },
       "minutes_played": {
         "status": "partial",
         "known_rows": 2,
-        "total_rows": 11
+        "total_rows": 12
       }
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2014–2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (9/11 dòng), kiến tạo (2/11 dòng), thẻ vàng (3/11 dòng), thẻ đỏ (8/11 dòng), phút thi đấu (2/11 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+      "Chỉ có số liệu một phần cho: bàn thắng (10/12 dòng), kiến tạo (2/12 dòng), thẻ vàng (3/12 dòng), thẻ đỏ (8/12 dòng), phút thi đấu (2/12 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -4909,10 +5781,20 @@
       11,
       28
     ],
-    "years_at_club": "2010 – 2020",
+    "years_at_club": "2009 – 2020",
     "photo_url": "https://vpf.vn/wp-content/uploads/2018/12/KHFC_VN0002257_NguyenVanViet_28-310x410.jpg",
     "bio_note": null,
     "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -5025,7 +5907,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 10,
+      "seasons_count": 11,
       "appearances": 45,
       "goals": 1,
       "assists": null,
@@ -5048,37 +5930,37 @@
       "appearances": {
         "status": "career_total_only",
         "known_rows": 3,
-        "total_rows": 11
+        "total_rows": 12
       },
       "goals": {
         "status": "partial",
-        "known_rows": 7,
-        "total_rows": 11
+        "known_rows": 8,
+        "total_rows": 12
       },
       "assists": {
         "status": "partial",
         "known_rows": 3,
-        "total_rows": 11
+        "total_rows": 12
       },
       "yellow_cards": {
         "status": "partial",
         "known_rows": 3,
-        "total_rows": 11
+        "total_rows": 12
       },
       "red_cards": {
         "status": "partial",
         "known_rows": 7,
-        "total_rows": 11
+        "total_rows": 12
       },
       "minutes_played": {
         "status": "partial",
         "known_rows": 3,
-        "total_rows": 11
+        "total_rows": 12
       }
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2018–2020; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (7/11 dòng), kiến tạo (3/11 dòng), thẻ vàng (3/11 dòng), thẻ đỏ (7/11 dòng), phút thi đấu (3/11 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+      "Chỉ có số liệu một phần cho: bàn thắng (8/12 dòng), kiến tạo (3/12 dòng), thẻ vàng (3/12 dòng), thẻ đỏ (7/12 dòng), phút thi đấu (3/12 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -5484,6 +6366,90 @@
     ]
   },
   {
+    "id": "hoang-phu-thanh",
+    "full_name": "Hoàng Phú Thành",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      11
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Cầu thủ mang áo số 11 (thường gọi là Phú Thành) thi đấu và ghi bàn cho Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 1,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 1,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/so-lieu-chuyen-mon-truoc-vong-26-giai-hnqg-anpha-petrol-2008/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
     "id": "hoang-van-ha",
     "full_name": "Hoàng Văn Hà",
     "nationality": "Việt Nam",
@@ -5578,6 +6544,90 @@
     ]
   },
   {
+    "id": "leonardo-a-dacosta",
+    "full_name": "Leonardo A. Dacosta",
+    "nationality": "Brazil",
+    "is_foreign": true,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      35
+    ],
+    "years_at_club": "2009",
+    "photo_url": null,
+    "bio_note": "Ngoại binh người Brazil mang áo số 35 thi đấu cho Than Quảng Ninh ở giải Hạng Nhất Quốc gia 2009 (ghi 1 bàn ở vòng 26).",
+    "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 1,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 1,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/tong-hop-so-lieu-chuyen-mon-giai-hnqg-cup-sino-2009/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
     "id": "melquiades",
     "full_name": "Melquiades",
     "nationality": "Tây Ban Nha",
@@ -5668,6 +6718,150 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu."
     ]
+  },
+  {
+    "id": "nguyen-xuan-quyet",
+    "full_name": "Nguyễn Xuân Quyết",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "birth_year": null,
+    "height_cm": null,
+    "weight_kg": null,
+    "position": "MF",
+    "era": "2002–2013 & 2014–2021",
+    "shirt_numbers": [
+      18
+    ],
+    "years_at_club": "2008 – 2014",
+    "photo_url": null,
+    "bio_note": "Tiền vệ kỳ cựu (biệt danh Quyết 'ma'), góp mặt trong giai đoạn thăng hạng 2013 và mùa đầu V.League 1 năm 2014.",
+    "appearances_note": null,
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 1,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2010,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2011,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2012,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2013,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": null,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2014,
+        "competition": "V.League 1",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": 0,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 7,
+      "appearances": null,
+      "goals": 1,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      },
+      "goals": {
+        "status": "partial",
+        "known_rows": 3,
+        "total_rows": 7
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      },
+      "red_cards": {
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 7
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 7
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (3/7 dòng), thẻ đỏ (1/7 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+    ],
+    "source": {
+      "verified": true,
+      "source_name": "Báo Quảng Ninh",
+      "source_url": "https://baoquangninh.vn/"
+    }
   },
   {
     "id": "trinh-hoai-nam",
@@ -8430,6 +9624,89 @@
     ]
   },
   {
+    "id": "hoang-ngoc-linh",
+    "full_name": "Hoàng Ngọc Linh",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "FW",
+    "shirt_numbers": [
+      22
+    ],
+    "years_at_club": "2009",
+    "photo_url": null,
+    "bio_note": "Tiền đạo mang áo số 22 thi đấu cho Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2009.",
+    "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-qua-vong-4-giai-hnqg-cup-sino-2009-chien-thang-dau-tay-cho-hp-hn-va-sai-gon-united/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
     "id": "hoang-van-hung",
     "full_name": "Hoàng Văn Hưng",
     "nationality": "Việt Nam",
@@ -8797,6 +10074,90 @@
     ]
   },
   {
+    "id": "leonardo-c-francisco",
+    "full_name": "Leonardo C. Francisco",
+    "nationality": "Brazil",
+    "is_foreign": true,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      7
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Ngoại binh người Brazil mang áo số 7 thi đấu trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/vong-5-giai-hnqg-anpha-petrol-2008-hancofood-can-tho-mat-ngoi-dau/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
     "id": "leonel-felice",
     "full_name": "Leonel Felice",
     "nationality": "Argentina",
@@ -8873,6 +10234,90 @@
     },
     "missing_data_notes": [
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu."
+    ]
+  },
+  {
+    "id": "le-khac-thanh",
+    "full_name": "Lê Khắc Thanh",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      22
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Cầu thủ mang áo số 22 trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/vong-5-giai-hnqg-anpha-petrol-2008-hancofood-can-tho-mat-ngoi-dau/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
     ]
   },
   {
@@ -8954,6 +10399,89 @@
     },
     "missing_data_notes": [
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu."
+    ]
+  },
+  {
+    "id": "le-quang-long",
+    "full_name": "Lê Quang Long",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "DF",
+    "shirt_numbers": [
+      21
+    ],
+    "years_at_club": "2006 – 2008",
+    "photo_url": null,
+    "bio_note": "Hậu vệ mang áo số 21 thi đấu cho Than Quảng Ninh giai đoạn 2006–2008 tại giải Hạng Nhất Quốc gia.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-qua-vong-23-giai-hnqg-anpha-petrol-2008/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": 1980,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chỉ ghi nhận năm sinh 1980, chưa rõ ngày/tháng sinh.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
     ]
   },
   {
@@ -9127,6 +10655,183 @@
     },
     "missing_data_notes": [
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu."
+    ]
+  },
+  {
+    "id": "nguyen-anh-tuan-senior",
+    "full_name": "Nguyễn Anh Tuấn",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      5
+    ],
+    "years_at_club": "2008 – 2009",
+    "photo_url": null,
+    "bio_note": "Cầu thủ kỳ cựu mang áo số 5 thi đấu trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia giai đoạn 2008–2009.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 2,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-thuc-vong-7-giai-hnqg-anpha-petrol-2008-xm-vinakansai-nb-vung-ngoi-dau/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 2,
+        "total_rows": 2
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
+    "id": "nguyen-duy-dong",
+    "full_name": "Nguyễn Duy Đông",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "DF",
+    "shirt_numbers": [
+      6
+    ],
+    "years_at_club": "2007 – 2008",
+    "photo_url": null,
+    "bio_note": "Hậu vệ trái mang áo số 6 từng khoác áo Than Quảng Ninh ở mùa giải Hạng Nhất Quốc gia 2007–2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/vong-1-giai-hang-nhat-qg-cup-anpha-petrol-2008-xm-v-ninh-binh-thang-lon/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
     ]
   },
   {
@@ -9777,6 +11482,185 @@
     ]
   },
   {
+    "id": "nguyen-xuan-nam",
+    "full_name": "Nguyễn Xuân Nam",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      3
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Cầu thủ mang áo số 3 trong đội hình Than Quảng Ninh tham dự giải Hạng Nhất Quốc gia 2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-qua-tran-dau-som-vong-3-giai-hnqg-anpha-petrol-2008-3-diem-dau-tay-cho-tt-ha-noi/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
+    "id": "nguyen-duc-thang-tqn",
+    "full_name": "Nguyễn Đức Thắng",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      10,
+      30
+    ],
+    "years_at_club": "2008 – 2009",
+    "photo_url": null,
+    "bio_note": "Cầu thủ thi đấu cho Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2008 (số 30) và 2009 (số 10).",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 2,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-qua-vong-1-giai-hnqg-cup-sino-2009/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 2,
+        "total_rows": 2
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 2
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
     "id": "ngo-anh-tuan",
     "full_name": "Ngô Anh Tuấn",
     "nationality": "Việt Nam",
@@ -9968,6 +11852,173 @@
     },
     "missing_data_notes": [
       "Chỉ có số liệu một phần cho: số trận ra sân (3/4 dòng), kiến tạo (3/4 dòng), phút thi đấu (3/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+    ]
+  },
+  {
+    "id": "phan-the-hieu",
+    "full_name": "Phan Thế Hiếu",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": "MF",
+    "shirt_numbers": [
+      14
+    ],
+    "years_at_club": "2007 – 2008",
+    "photo_url": null,
+    "bio_note": "Tiền vệ kỳ cựu mang áo số 14 chuyển đến Than Quảng Ninh giai đoạn 2007 và đầu mùa giải Hạng Nhất Quốc gia 2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/vong-1-giai-hang-nhat-qg-cup-anpha-petrol-2008-xm-v-ninh-binh-thang-lon/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": 1974,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chỉ ghi nhận năm sinh 1974, chưa rõ ngày/tháng sinh.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+    ]
+  },
+  {
+    "id": "pham-manh-dung",
+    "full_name": "Phạm Mạnh Dũng",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      14
+    ],
+    "years_at_club": "2009",
+    "photo_url": null,
+    "bio_note": "Cầu thủ mang áo số 14 ra sân cho Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2009.",
+    "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-qua-vong-2-giai-hnqg-cup-sino-2009/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
     ]
   },
   {
@@ -10207,6 +12258,90 @@
     },
     "missing_data_notes": [
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu."
+    ]
+  },
+  {
+    "id": "van-phuong",
+    "full_name": "Văn Phương",
+    "nationality": "Việt Nam",
+    "is_foreign": false,
+    "birth_date": null,
+    "position": null,
+    "shirt_numbers": [
+      16
+    ],
+    "years_at_club": "2008",
+    "photo_url": null,
+    "bio_note": "Cầu thủ mang áo số 16 thi đấu cho Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2008.",
+    "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      }
+    ],
+    "career_totals": {
+      "seasons_count": 1,
+      "appearances": null,
+      "goals": 0,
+      "assists": null,
+      "yellow_cards": null,
+      "red_cards": null,
+      "minutes_played": null,
+      "vleague1_goals": 0
+    },
+    "source": {
+      "verified": true,
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-qua-vong-20-giai-hnqg-anpha-petrol-2008/"
+    },
+    "height_cm": null,
+    "weight_kg": null,
+    "appearances_note": null,
+    "era": "2002–2013",
+    "birth_year": null,
+    "career_coverage": {
+      "appearances": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "goals": {
+        "status": "complete",
+        "known_rows": 1,
+        "total_rows": 1
+      },
+      "assists": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "yellow_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "red_cards": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      },
+      "minutes_played": {
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
+      }
+    },
+    "missing_data_notes": [
+      "Chưa có ảnh chân dung lưu trữ.",
+      "Chưa có ngày sinh chi tiết.",
+      "Chưa có thông tin vị trí thi đấu cụ thể.",
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
     ]
   },
   {
@@ -11239,10 +13374,20 @@
     "shirt_numbers": [
       23
     ],
-    "years_at_club": "2010",
+    "years_at_club": "2008 – 2010",
     "photo_url": null,
-    "bio_note": "Cầu thủ đăng ký trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2010).",
+    "bio_note": "Cầu thủ mang áo số 23 khoác áo Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2008–2010).",
     "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -11255,7 +13400,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 1,
+      "seasons_count": 2,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -11278,39 +13423,40 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 1
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 2
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có thông tin vị trí thi đấu cụ thể.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -11732,72 +13878,32 @@
     ]
   },
   {
-    "id": "hoang-van-thanh",
-    "full_name": "Hoàng Văn Thành",
+    "id": "la-manh-tuong",
+    "full_name": "Lã Mạnh Tường",
     "nationality": "Việt Nam",
     "is_foreign": false,
     "birth_date": null,
     "position": "MF",
     "shirt_numbers": [
-      29
+      12
     ],
-    "years_at_club": "2010 – 2014",
+    "years_at_club": "2009",
     "photo_url": null,
-    "bio_note": "Cầu thủ đăng ký trong đội hình CLB Than Quảng Ninh giai đoạn 2010–2014.",
+    "bio_note": "Tiền vệ mang áo số 12 khoác áo Than Quảng Ninh tại Cúp Quốc gia đầu mùa giải 2009.",
     "seasons_stats": [
       {
-        "season": 2010,
-        "competition": "V.League 2",
+        "season": 2009,
+        "competition": "Cúp Quốc gia",
         "appearances": null,
         "goals": null,
         "assists": null,
         "yellow_cards": null,
         "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2011,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2012,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2013,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2014,
-        "competition": "V.League 1",
-        "appearances": null,
-        "goals": 0,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": 0,
         "minutes_played": null
       }
     ],
     "career_totals": {
-      "seasons_count": 5,
+      "seasons_count": 1,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -11808,51 +13914,50 @@
     },
     "source": {
       "verified": true,
-      "source_name": "Wikipedia",
-      "source_url": "https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh"
+      "source_name": "VFF",
+      "source_url": "https://vff.org.vn/ket-qua-vong-1-16-cup-quoc-gia-the-vissai-cement-cup-2009/"
     },
     "height_cm": null,
     "weight_kg": null,
     "appearances_note": null,
-    "era": "2002–2013 & 2014–2021",
+    "era": "2002–2013",
     "birth_year": null,
     "career_coverage": {
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 5
+        "total_rows": 1
       },
       "goals": {
-        "status": "partial",
-        "known_rows": 1,
-        "total_rows": 5
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 5
+        "total_rows": 1
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 5
+        "total_rows": 1
       },
       "red_cards": {
-        "status": "partial",
-        "known_rows": 1,
-        "total_rows": 5
+        "status": "missing",
+        "known_rows": 0,
+        "total_rows": 1
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 5
+        "total_rows": 1
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/5 dòng), thẻ đỏ (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
     ]
   },
   {
@@ -11930,109 +14035,6 @@
         "status": "missing",
         "known_rows": 0,
         "total_rows": 1
-      }
-    },
-    "missing_data_notes": [
-      "Chưa có ảnh chân dung lưu trữ.",
-      "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
-    ]
-  },
-  {
-    "id": "le-dinh-tai",
-    "full_name": "Lê Đình Tài",
-    "nationality": "Việt Nam",
-    "is_foreign": false,
-    "birth_date": null,
-    "position": "MF",
-    "shirt_numbers": [
-      20
-    ],
-    "years_at_club": "2010 – 2012",
-    "photo_url": null,
-    "bio_note": "Cầu thủ đăng ký trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2010–2012).",
-    "seasons_stats": [
-      {
-        "season": 2010,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2011,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2012,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      }
-    ],
-    "career_totals": {
-      "seasons_count": 3,
-      "appearances": null,
-      "goals": null,
-      "assists": null,
-      "yellow_cards": null,
-      "red_cards": null,
-      "minutes_played": null,
-      "vleague1_goals": 0
-    },
-    "source": {
-      "verified": true,
-      "source_name": "Wikipedia",
-      "source_url": "https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh"
-    },
-    "height_cm": null,
-    "weight_kg": null,
-    "appearances_note": null,
-    "era": "2002–2013",
-    "birth_year": null,
-    "career_coverage": {
-      "appearances": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "assists": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "yellow_cards": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "red_cards": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "minutes_played": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
       }
     },
     "missing_data_notes": [
@@ -12487,10 +14489,20 @@
     "shirt_numbers": [
       7
     ],
-    "years_at_club": "2010",
+    "years_at_club": "2009 – 2010",
     "photo_url": null,
-    "bio_note": "Trung vệ từng thi đấu cho Than Quảng Ninh ở mùa giải Hạng Nhất Quốc gia 2010.",
+    "bio_note": "Trung vệ mang áo số 7 thi đấu cho Than Quảng Ninh tại giải Hạng Nhất Quốc gia giai đoạn 2009–2010.",
     "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -12503,7 +14515,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 1,
+      "seasons_count": 2,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -12526,38 +14538,39 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 1
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 2
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 2
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -12672,111 +14685,6 @@
     }
   },
   {
-    "id": "nguyen-manh-tuan-anh",
-    "full_name": "Nguyễn Mạnh Tuấn Anh",
-    "nationality": "Việt Nam",
-    "is_foreign": false,
-    "birth_date": null,
-    "position": "MF",
-    "shirt_numbers": [
-      21,
-      24
-    ],
-    "years_at_club": "2013 – 2015",
-    "photo_url": null,
-    "bio_note": "Tiền vệ người bản địa thi đấu giai đoạn 2013–2015 (không may gặp chấn thương nặng tại vòng 21 V.League 2014 trên SVĐ Cẩm Phả).",
-    "seasons_stats": [
-      {
-        "season": 2013,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2014,
-        "competition": "V.League 1",
-        "appearances": null,
-        "goals": 0,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": 0,
-        "minutes_played": null
-      },
-      {
-        "season": 2015,
-        "competition": "V.League 1",
-        "appearances": null,
-        "goals": 0,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": 0,
-        "minutes_played": null
-      }
-    ],
-    "career_totals": {
-      "seasons_count": 3,
-      "appearances": null,
-      "goals": null,
-      "assists": null,
-      "yellow_cards": null,
-      "red_cards": null,
-      "minutes_played": null,
-      "vleague1_goals": 0
-    },
-    "source": {
-      "verified": true,
-      "source_name": "Wikipedia",
-      "source_url": "https://vi.wikipedia.org/wiki/C%C3%A2u_l%E1%BA%A1c_b%E1%BB%99_b%C3%B3ng_%C4%91%C3%A1_Than_Qu%E1%BA%A3ng_Ninh"
-    },
-    "height_cm": null,
-    "weight_kg": null,
-    "appearances_note": null,
-    "era": "2002–2013 & 2014–2021",
-    "birth_year": null,
-    "career_coverage": {
-      "appearances": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "goals": {
-        "status": "partial",
-        "known_rows": 2,
-        "total_rows": 3
-      },
-      "assists": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "yellow_cards": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      },
-      "red_cards": {
-        "status": "partial",
-        "known_rows": 2,
-        "total_rows": 3
-      },
-      "minutes_played": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
-      }
-    },
-    "missing_data_notes": [
-      "Chưa có ảnh chân dung lưu trữ.",
-      "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (2/3 dòng), thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
-    ]
-  },
-  {
     "id": "nguyen-manh-uong",
     "full_name": "Nguyễn Mạnh Uông",
     "nationality": "Việt Nam",
@@ -12856,12 +14764,33 @@
     "position": "MF",
     "shirt_numbers": [
       9,
+      17,
       27
     ],
-    "years_at_club": "2010 – 2011",
+    "years_at_club": "2008 – 2011",
     "photo_url": null,
     "bio_note": "Cầu thủ đăng ký trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2010–2011).",
     "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -12884,7 +14813,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 2,
+      "seasons_count": 4,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -12907,38 +14836,39 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 2
+        "status": "partial",
+        "known_rows": 2,
+        "total_rows": 4
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (2/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -13387,130 +15317,6 @@
     ]
   },
   {
-    "id": "nguyen-xuan-quyet",
-    "full_name": "Nguyễn Xuân Quyết",
-    "nationality": "Việt Nam",
-    "is_foreign": false,
-    "birth_date": null,
-    "birth_year": null,
-    "height_cm": null,
-    "weight_kg": null,
-    "position": "MF",
-    "era": "2002–2013 & 2014–2021",
-    "shirt_numbers": [
-      18
-    ],
-    "years_at_club": "2010 – 2014",
-    "photo_url": null,
-    "bio_note": "Tiền vệ kỳ cựu (biệt danh Quyết 'ma'), góp mặt trong giai đoạn thăng hạng 2013 và mùa đầu V.League 1 năm 2014.",
-    "appearances_note": null,
-    "seasons_stats": [
-      {
-        "season": 2010,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2011,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2012,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2013,
-        "competition": "V.League 2",
-        "appearances": null,
-        "goals": null,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": null,
-        "minutes_played": null
-      },
-      {
-        "season": 2014,
-        "competition": "V.League 1",
-        "appearances": null,
-        "goals": 0,
-        "assists": null,
-        "yellow_cards": null,
-        "red_cards": 0,
-        "minutes_played": null
-      }
-    ],
-    "career_totals": {
-      "seasons_count": 5,
-      "appearances": null,
-      "goals": null,
-      "assists": null,
-      "yellow_cards": null,
-      "red_cards": null,
-      "minutes_played": null,
-      "vleague1_goals": 0
-    },
-    "career_coverage": {
-      "appearances": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 5
-      },
-      "goals": {
-        "status": "partial",
-        "known_rows": 1,
-        "total_rows": 5
-      },
-      "assists": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 5
-      },
-      "yellow_cards": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 5
-      },
-      "red_cards": {
-        "status": "partial",
-        "known_rows": 1,
-        "total_rows": 5
-      },
-      "minutes_played": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 5
-      }
-    },
-    "missing_data_notes": [
-      "Chưa có ảnh chân dung lưu trữ.",
-      "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/5 dòng), thẻ đỏ (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
-    ],
-    "source": {
-      "verified": true,
-      "source_name": "Báo Quảng Ninh",
-      "source_url": "https://baoquangninh.vn/"
-    }
-  },
-  {
     "id": "nguyen-xuan-quyen",
     "full_name": "Nguyễn Xuân Quyền",
     "nationality": "Việt Nam",
@@ -13530,6 +15336,26 @@
     "appearances_note": null,
     "seasons_stats": [
       {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
         "season": 2012,
         "competition": "V.League 2",
         "appearances": null,
@@ -13551,7 +15377,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 2,
+      "seasons_count": 4,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -13564,38 +15390,39 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 2
+        "status": "partial",
+        "known_rows": 2,
+        "total_rows": 4
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 4
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (2/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ],
     "source": {
       "verified": true,
@@ -13753,10 +15580,30 @@
     "shirt_numbers": [
       26
     ],
-    "years_at_club": "2010",
+    "years_at_club": "2008 – 2010",
     "photo_url": null,
-    "bio_note": "Cầu thủ đăng ký trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2010).",
+    "bio_note": "Cầu thủ mang áo số 26 khoác áo Than Quảng Ninh tại giải Hạng Nhất Quốc gia giai đoạn 2008–2010.",
     "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -13769,7 +15616,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 1,
+      "seasons_count": 3,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -13792,39 +15639,40 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 3
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 1
+        "status": "partial",
+        "known_rows": 2,
+        "total_rows": 3
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 3
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 3
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 3
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 1
+        "total_rows": 3
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có thông tin vị trí thi đấu cụ thể.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -13838,10 +15686,20 @@
       22,
       30
     ],
-    "years_at_club": "2010 – 2011",
+    "years_at_club": "2009 – 2011",
     "photo_url": null,
     "bio_note": "Cầu thủ đăng ký trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2010–2011).",
     "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -13864,7 +15722,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 2,
+      "seasons_count": 3,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -13887,38 +15745,39 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 2
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 3
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (1/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -14924,10 +16783,20 @@
     "shirt_numbers": [
       2
     ],
-    "years_at_club": "2010 – 2011",
+    "years_at_club": "2009 – 2011",
     "photo_url": null,
-    "bio_note": "Thủ môn mang áo số 2 của Than Quảng Ninh tại giải Hạng Nhất Quốc gia 2010–2011.",
+    "bio_note": "Thủ môn mang áo số 2 của Than Quảng Ninh tại giải Hạng Nhất Quốc gia giai đoạn 2009–2011.",
     "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -14950,7 +16819,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 2,
+      "seasons_count": 3,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -14973,38 +16842,39 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 2
+        "status": "partial",
+        "known_rows": 1,
+        "total_rows": 3
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (1/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -15088,10 +16958,20 @@
     "shirt_numbers": [
       25
     ],
-    "years_at_club": "2010, 2014",
+    "years_at_club": "2009 – 2010, 2014",
     "photo_url": null,
     "bio_note": "Cầu thủ đăng ký trong đội hình CLB Than Quảng Ninh giai đoạn 2010–2014.",
     "seasons_stats": [
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -15114,7 +16994,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 2,
+      "seasons_count": 3,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -15137,39 +17017,39 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "goals": {
         "status": "partial",
-        "known_rows": 1,
-        "total_rows": 2
+        "known_rows": 2,
+        "total_rows": 3
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       },
       "red_cards": {
         "status": "partial",
         "known_rows": 1,
-        "total_rows": 2
+        "total_rows": 3
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 2
+        "total_rows": 3
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng), thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
+      "Chỉ có số liệu một phần cho: bàn thắng (2/3 dòng), thẻ đỏ (1/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -15758,10 +17638,30 @@
     "shirt_numbers": [
       28
     ],
-    "years_at_club": "2010 – 2012",
+    "years_at_club": "2008 – 2012",
     "photo_url": null,
-    "bio_note": "Cầu thủ đăng ký trong đội hình Than Quảng Ninh tại giải Hạng Nhất Quốc gia (2010–2012).",
+    "bio_note": "Hậu vệ mang áo số 28 thi đấu cho Than Quảng Ninh tại giải Hạng Nhất Quốc gia giai đoạn 2008–2012.",
     "seasons_stats": [
+      {
+        "season": 2008,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
+      {
+        "season": 2009,
+        "competition": "V.League 2",
+        "appearances": null,
+        "goals": 0,
+        "assists": null,
+        "yellow_cards": null,
+        "red_cards": null,
+        "minutes_played": null
+      },
       {
         "season": 2010,
         "competition": "V.League 2",
@@ -15794,7 +17694,7 @@
       }
     ],
     "career_totals": {
-      "seasons_count": 3,
+      "seasons_count": 5,
       "appearances": null,
       "goals": null,
       "assists": null,
@@ -15817,38 +17717,39 @@
       "appearances": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 3
+        "total_rows": 5
       },
       "goals": {
-        "status": "missing",
-        "known_rows": 0,
-        "total_rows": 3
+        "status": "partial",
+        "known_rows": 2,
+        "total_rows": 5
       },
       "assists": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 3
+        "total_rows": 5
       },
       "yellow_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 3
+        "total_rows": 5
       },
       "red_cards": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 3
+        "total_rows": 5
       },
       "minutes_played": {
         "status": "missing",
         "known_rows": 0,
-        "total_rows": 3
+        "total_rows": 5
       }
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
-      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, bàn thắng, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu."
+      "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
+      "Chỉ có số liệu một phần cho: bàn thắng (2/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {

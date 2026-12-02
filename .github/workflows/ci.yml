@@ -90,7 +90,7 @@ jobs:
           with open("src/data/fanzone.js", encoding="utf-8") as f:
               fz_txt = f.read()
           yt_ids = re.findall(r"youtubeId:\s*'([a-zA-Z0-9_-]{11})'", fz_txt)
-          assert len(yt_ids) == 15, f"Expected 15 YouTube IDs in fanzone.js, got {len(yt_ids)}"
+          assert len(yt_ids) == 16, f"Expected 16 YouTube IDs in fanzone.js, got {len(yt_ids)}"
 
           for required in ("public/tqn-logo.svg", "public/og-cover.png", "dist/index.html"):
               assert os.path.exists(required) and os.path.getsize(required) > 0, f"Missing {required}"

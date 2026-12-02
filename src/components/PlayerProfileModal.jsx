@@ -29,9 +29,9 @@ function formatTotalDisplay(val, cov, suffix = '') {
   if (status === 'partial') {
     if (val === null || val === undefined) {
       return {
-        text: 'Chưa đủ',
+        text: '—',
         sub: `Chỉ rõ ${cov.known_rows}/${cov.total_rows} dòng`,
-        cls: 'text-amber-300/80 text-xs font-semibold',
+        cls: 'text-gray-500',
       };
     }
     return {

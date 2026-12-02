@@ -278,7 +278,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2009–2017; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (20/21 dòng), kiến tạo (1/21 dòng), thẻ vàng (1/21 dòng), thẻ đỏ (6/21 dòng), phút thi đấu (1/21 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (20/21 dòng), kiến tạo (1/21 dòng), thẻ vàng (1/21 dòng), thẻ đỏ (6/21 dòng), phút thi đấu (1/21 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -410,7 +410,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/6 dòng), kiến tạo (1/6 dòng), thẻ vàng (1/6 dòng), thẻ đỏ (4/6 dòng), phút thi đấu (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/6 dòng), kiến tạo (1/6 dòng), thẻ vàng (1/6 dòng), thẻ đỏ (4/6 dòng), phút thi đấu (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -642,7 +642,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2008–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (12/16 dòng), kiến tạo (5/16 dòng), thẻ vàng (6/16 dòng), thẻ đỏ (10/16 dòng), phút thi đấu (5/16 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (12/16 dòng), kiến tạo (5/16 dòng), thẻ vàng (6/16 dòng), thẻ đỏ (10/16 dòng), phút thi đấu (5/16 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -875,7 +875,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2015–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (5/16 dòng), thẻ vàng (6/16 dòng), thẻ đỏ (9/16 dòng), phút thi đấu (5/16 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (5/16 dòng), thẻ vàng (6/16 dòng), thẻ đỏ (9/16 dòng), phút thi đấu (5/16 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -976,7 +976,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/3 dòng), kiến tạo (1/3 dòng), thẻ vàng (2/3 dòng), phút thi đấu (1/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/3 dòng), kiến tạo (1/3 dòng), thẻ vàng (2/3 dòng), phút thi đấu (1/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1149,7 +1149,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2015–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (5/10 dòng), thẻ vàng (6/10 dòng), thẻ đỏ (9/10 dòng), phút thi đấu (5/10 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (5/10 dòng), thẻ vàng (6/10 dòng), thẻ đỏ (9/10 dòng), phút thi đấu (5/10 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1243,7 +1243,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, thẻ đỏ, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1346,7 +1346,7 @@
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2014; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/3 dòng), thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/3 dòng), thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1546,7 +1546,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (4/5 dòng), kiến tạo (1/5 dòng), thẻ vàng (1/5 dòng), thẻ đỏ (3/5 dòng), phút thi đấu (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (4/5 dòng), kiến tạo (1/5 dòng), thẻ vàng (1/5 dòng), thẻ đỏ (3/5 dòng), phút thi đấu (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1647,7 +1647,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (2/3 dòng), thẻ vàng (2/3 dòng), thẻ đỏ (2/3 dòng), phút thi đấu (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (2/3 dòng), thẻ vàng (2/3 dòng), thẻ đỏ (2/3 dòng), phút thi đấu (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1741,7 +1741,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Tổng số trận ra sân ghi nhận theo: Mùa 2010 ghi 13 bàn (đồng Vua phá lưới Hạng Nhất Quốc gia 2010); chưa đủ biên bản V.League 2015; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1884,7 +1884,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2017–2020; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (4/7 dòng), thẻ vàng (5/7 dòng), thẻ đỏ (6/7 dòng), phút thi đấu (4/7 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (4/7 dòng), thẻ vàng (5/7 dòng), thẻ đỏ (6/7 dòng), phút thi đấu (4/7 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -1977,7 +1977,7 @@
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng), thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng), thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2080,7 +2080,7 @@
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2015–2016; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2183,7 +2183,7 @@
     "missing_data_notes": [
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2365,7 +2365,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (2/3 dòng), thẻ vàng (2/3 dòng), thẻ đỏ (2/3 dòng), phút thi đấu (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (2/3 dòng), thẻ vàng (2/3 dòng), thẻ đỏ (2/3 dòng), phút thi đấu (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2499,7 +2499,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (2/6 dòng), thẻ đỏ (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (2/6 dòng), thẻ đỏ (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2641,7 +2641,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2017–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (5/7 dòng), thẻ vàng (6/7 dòng), phút thi đấu (5/7 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (5/7 dòng), thẻ vàng (6/7 dòng), phút thi đấu (5/7 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2794,7 +2794,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn V.League 1 2015–2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (6/8 dòng), kiến tạo (1/8 dòng), thẻ vàng (1/8 dòng), thẻ đỏ (5/8 dòng), phút thi đấu (1/8 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (6/8 dòng), kiến tạo (1/8 dòng), thẻ vàng (1/8 dòng), thẻ đỏ (5/8 dòng), phút thi đấu (1/8 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -2967,7 +2967,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2014–2020; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (4/10 dòng), thẻ vàng (5/10 dòng), thẻ đỏ (9/10 dòng), phút thi đấu (4/10 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (4/10 dòng), thẻ vàng (5/10 dòng), thẻ đỏ (9/10 dòng), phút thi đấu (4/10 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -3129,7 +3129,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (6/9 dòng), kiến tạo (4/9 dòng), thẻ vàng (5/9 dòng), thẻ đỏ (8/9 dòng), phút thi đấu (4/9 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (6/9 dòng), kiến tạo (4/9 dòng), thẻ vàng (5/9 dòng), thẻ đỏ (8/9 dòng), phút thi đấu (4/9 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -3291,7 +3291,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (3/9 dòng), kiến tạo (3/9 dòng), thẻ vàng (3/9 dòng), thẻ đỏ (8/9 dòng), phút thi đấu (3/9 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (3/9 dòng), kiến tạo (3/9 dòng), thẻ vàng (3/9 dòng), thẻ đỏ (8/9 dòng), phút thi đấu (3/9 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -3384,7 +3384,7 @@
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2014; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -3518,7 +3518,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (2/6 dòng), thẻ đỏ (2/6 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (2/6 dòng), thẻ đỏ (2/6 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -3689,7 +3689,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (4/10 dòng), bàn thắng (8/10 dòng), kiến tạo (4/10 dòng), thẻ vàng (5/10 dòng), thẻ đỏ (8/10 dòng), phút thi đấu (4/10 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (4/10 dòng), bàn thắng (8/10 dòng), kiến tạo (4/10 dòng), thẻ vàng (5/10 dòng), thẻ đỏ (8/10 dòng), phút thi đấu (4/10 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -3982,7 +3982,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/4 dòng), kiến tạo (2/4 dòng), thẻ vàng (2/4 dòng), thẻ đỏ (3/4 dòng), phút thi đấu (2/4 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/4 dòng), kiến tạo (2/4 dòng), thẻ vàng (2/4 dòng), thẻ đỏ (3/4 dòng), phút thi đấu (2/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -4105,7 +4105,7 @@
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2016–2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (1/5 dòng), thẻ vàng (1/5 dòng), thẻ đỏ (4/5 dòng), phút thi đấu (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (1/5 dòng), thẻ vàng (1/5 dòng), thẻ đỏ (4/5 dòng), phút thi đấu (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -4357,7 +4357,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2015–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (5/10 dòng), thẻ vàng (6/10 dòng), thẻ đỏ (9/10 dòng), phút thi đấu (5/10 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (5/10 dòng), thẻ vàng (6/10 dòng), thẻ đỏ (9/10 dòng), phút thi đấu (5/10 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -4519,7 +4519,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2015–2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (8/9 dòng), kiến tạo (1/9 dòng), thẻ vàng (1/9 dòng), thẻ đỏ (5/9 dòng), phút thi đấu (1/9 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (8/9 dòng), kiến tạo (1/9 dòng), thẻ vàng (1/9 dòng), thẻ đỏ (5/9 dòng), phút thi đấu (1/9 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -4632,7 +4632,7 @@
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2014–2016; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: thẻ đỏ (3/4 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: thẻ đỏ (3/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -4895,7 +4895,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2014–2018; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (9/11 dòng), kiến tạo (2/11 dòng), thẻ vàng (3/11 dòng), thẻ đỏ (8/11 dòng), phút thi đấu (2/11 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (9/11 dòng), kiến tạo (2/11 dòng), thẻ vàng (3/11 dòng), thẻ đỏ (8/11 dòng), phút thi đấu (2/11 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -5078,7 +5078,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2018–2020; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: bàn thắng (7/11 dòng), kiến tạo (3/11 dòng), thẻ vàng (3/11 dòng), thẻ đỏ (7/11 dòng), phút thi đấu (3/11 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (7/11 dòng), kiến tạo (3/11 dòng), thẻ vàng (3/11 dòng), thẻ đỏ (7/11 dòng), phút thi đấu (3/11 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -5211,7 +5211,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2016–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (1/6 dòng), thẻ vàng (2/6 dòng), phút thi đấu (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (1/6 dòng), thẻ vàng (2/6 dòng), phút thi đấu (1/6 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -5304,7 +5304,7 @@
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2015; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -5574,7 +5574,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chỉ ghi nhận năm sinh 1976, chưa rõ ngày/tháng sinh.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng), thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng), thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -5872,7 +5872,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Giai đoạn 2018–2021; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: kiến tạo (3/4 dòng), phút thi đấu (3/4 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: kiến tạo (3/4 dòng), phút thi đấu (3/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -6004,7 +6004,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (4/6 dòng), kiến tạo (4/6 dòng), thẻ vàng (5/6 dòng), phút thi đấu (4/6 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (4/6 dòng), kiến tạo (4/6 dòng), thẻ vàng (5/6 dòng), phút thi đấu (4/6 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -6495,7 +6495,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/5 dòng), kiến tạo (2/5 dòng), thẻ vàng (3/5 dòng), phút thi đấu (2/5 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/5 dòng), kiến tạo (2/5 dòng), thẻ vàng (3/5 dòng), phút thi đấu (2/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -6667,7 +6667,7 @@
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2017; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
       "Chưa có dữ liệu đầy đủ cho: kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -7028,7 +7028,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: V.League 1 2017; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (1/3 dòng), thẻ vàng (1/3 dòng), phút thi đấu (1/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (1/3 dòng), thẻ vàng (1/3 dòng), phút thi đấu (1/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -7512,7 +7512,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/7 dòng), kiến tạo (2/7 dòng), thẻ vàng (3/7 dòng), phút thi đấu (2/7 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/7 dòng), kiến tạo (2/7 dòng), thẻ vàng (3/7 dòng), phút thi đấu (2/7 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -7772,7 +7772,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (2/3 dòng), thẻ vàng (2/3 dòng), phút thi đấu (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/3 dòng), kiến tạo (2/3 dòng), thẻ vàng (2/3 dòng), phút thi đấu (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -9393,7 +9393,7 @@
     },
     "missing_data_notes": [
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -9568,7 +9568,7 @@
     },
     "missing_data_notes": [
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -9773,7 +9773,7 @@
     },
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/5 dòng), kiến tạo (2/5 dòng), thẻ vàng (3/5 dòng), phút thi đấu (2/5 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/5 dòng), kiến tạo (2/5 dòng), thẻ vàng (3/5 dòng), phút thi đấu (2/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -9967,7 +9967,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (3/4 dòng), kiến tạo (3/4 dòng), phút thi đấu (3/4 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (3/4 dòng), kiến tạo (3/4 dòng), phút thi đấu (3/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -10300,7 +10300,7 @@
     "missing_data_notes": [
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: thẻ vàng (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -10412,7 +10412,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/4 dòng), kiến tạo (1/4 dòng), thẻ vàng (2/4 dòng), phút thi đấu (1/4 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/4 dòng), kiến tạo (1/4 dòng), thẻ vàng (2/4 dòng), phút thi đấu (1/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -10615,7 +10615,7 @@
     },
     "missing_data_notes": [
       "Tổng số trận ra sân ghi nhận theo: Toàn sự nghiệp tại CLB 2011–2020; chưa có số liệu tách lẻ đầy đủ cho mọi mùa.",
-      "Chỉ có số liệu một phần cho: số trận ra sân (8/13 dòng), bàn thắng (9/13 dòng), kiến tạo (4/13 dòng), thẻ vàng (5/13 dòng), thẻ đỏ (9/13 dòng), phút thi đấu (4/13 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (8/13 dòng), bàn thắng (9/13 dòng), kiến tạo (4/13 dòng), thẻ vàng (5/13 dòng), thẻ đỏ (9/13 dòng), phút thi đấu (4/13 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -10788,7 +10788,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (3/10 dòng), bàn thắng (6/10 dòng), kiến tạo (3/10 dòng), thẻ vàng (3/10 dòng), thẻ đỏ (6/10 dòng), phút thi đấu (3/10 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (3/10 dòng), bàn thắng (6/10 dòng), kiến tạo (3/10 dòng), thẻ vàng (3/10 dòng), thẻ đỏ (6/10 dòng), phút thi đấu (3/10 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -10942,7 +10942,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (2/8 dòng), bàn thắng (6/8 dòng), kiến tạo (2/8 dòng), thẻ vàng (3/8 dòng), thẻ đỏ (6/8 dòng), phút thi đấu (2/8 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (2/8 dòng), bàn thắng (6/8 dòng), kiến tạo (2/8 dòng), thẻ vàng (3/8 dòng), thẻ đỏ (6/8 dòng), phút thi đấu (2/8 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -11728,7 +11728,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/11 dòng), bàn thắng (7/11 dòng), kiến tạo (1/11 dòng), thẻ vàng (2/11 dòng), thẻ đỏ (7/11 dòng), phút thi đấu (1/11 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/11 dòng), bàn thắng (7/11 dòng), kiến tạo (1/11 dòng), thẻ vàng (2/11 dòng), thẻ đỏ (7/11 dòng), phút thi đấu (1/11 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -11852,7 +11852,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/5 dòng), thẻ đỏ (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (1/5 dòng), thẻ đỏ (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -12390,7 +12390,7 @@
       }
     },
     "missing_data_notes": [
-      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng), bàn thắng (1/2 dòng), kiến tạo (1/2 dòng), thẻ vàng (1/2 dòng), thẻ đỏ (1/2 dòng), phút thi đấu (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: số trận ra sân (1/2 dòng), bàn thắng (1/2 dòng), kiến tạo (1/2 dòng), thẻ vàng (1/2 dòng), thẻ đỏ (1/2 dòng), phút thi đấu (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -12773,7 +12773,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (2/3 dòng), thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (2/3 dòng), thẻ đỏ (2/3 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -13502,7 +13502,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/5 dòng), thẻ đỏ (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (1/5 dòng), thẻ đỏ (1/5 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ],
     "source": {
       "verified": true,
@@ -14347,7 +14347,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng), thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng), thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -14911,7 +14911,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/4 dòng), thẻ đỏ (1/4 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (1/4 dòng), thẻ đỏ (1/4 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {
@@ -15169,7 +15169,7 @@
       "Chưa có ảnh chân dung lưu trữ.",
       "Chưa có ngày sinh chi tiết.",
       "Chưa có dữ liệu đầy đủ cho: số trận ra sân, kiến tạo, thẻ vàng, phút thi đấu.",
-      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng), thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ')."
+      "Chỉ có số liệu một phần cho: bàn thắng (1/2 dòng), thẻ đỏ (1/2 dòng) (tổng hiển thị là mức tối thiểu hoặc '—')."
     ]
   },
   {

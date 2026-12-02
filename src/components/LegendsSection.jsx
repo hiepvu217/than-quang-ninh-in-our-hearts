@@ -97,7 +97,7 @@ function formatCardStat(val, covObj) {
   }
   if (st === 'partial') {
     if (val === null || val === undefined) {
-      return { text: 'Chưa đủ', muted: false, partial: true, tiny: true };
+      return { text: '—', muted: true, partial: false };
     }
     return { text: `${val}+`, muted: false, partial: true };
   }
@@ -429,7 +429,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
                   </span>
                 )}
               </span>
-              <span>“—” / “Chưa đủ” = chưa đủ dữ liệu chi tiết • “+” = tổng tối thiểu từ các mùa có dữ liệu</span>
+              <span>“—” = chưa đủ dữ liệu chi tiết • “+” = tổng tối thiểu từ các mùa có dữ liệu</span>
             </div>
           </div>
 

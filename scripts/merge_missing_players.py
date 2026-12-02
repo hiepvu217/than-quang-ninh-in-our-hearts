@@ -438,7 +438,7 @@ def recompute_totals_and_coverage(p, preserved_cto=None):
         if missing_fields:
             notes.append("Chưa có dữ liệu đầy đủ cho: " + ", ".join(missing_fields) + ".")
         if partial_fields:
-            notes.append("Chỉ có số liệu một phần cho: " + ", ".join(partial_fields) + " (tổng hiển thị là mức tối thiểu hoặc 'Chưa đủ').")
+            notes.append("Chỉ có số liệu một phần cho: " + ", ".join(partial_fields) + " (tổng hiển thị là mức tối thiểu hoặc '—').")
     p["missing_data_notes"] = notes
 
 

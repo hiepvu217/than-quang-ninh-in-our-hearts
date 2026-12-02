@@ -18,22 +18,22 @@ export default defineConfig({
             normalized.includes('/node_modules/react-dom/') ||
             normalized.includes('/node_modules/scheduler/')
           ) {
-            return 'vendor-react';
+            return 'react-vendor';
           }
           if (normalized.includes('/node_modules/lucide-react/')) {
-            return 'vendor-icons';
+            return 'icons-vendor';
           }
           if (
             normalized.includes('/src/data/seasons/') ||
             normalized.includes('/src/data/competitions/')
           ) {
-            return 'data-matches';
+            return 'matches-db';
           }
           if (
             normalized.includes('/src/data/players.json') ||
             normalized.includes('/src/data/coaches.json')
           ) {
-            return 'data-people';
+            return 'people-db';
           }
         },
       },

@@ -108,7 +108,7 @@ export default function App() {
             </div>
           </div>
           <p className="font-mono-num text-xs text-[#D4AF37]">
-            KỶ LUẬT &amp; ĐỒNG TÂM • MÃI TRONG TIM NGƯỜI ĐẤT MỎ
+            KỶ LUẬT &amp; ĐỒNG TÂM • MÃI MÃI TRONG TIM NGƯỜI DÂN ĐẤT MỎ
           </p>
         </div>
       </footer>

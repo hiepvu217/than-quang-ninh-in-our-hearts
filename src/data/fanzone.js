@@ -92,11 +92,10 @@ export const FANZONE_VIDEOS = [
     matchComp: 'Cúp Quốc gia',
     description:
       'Chiến thắng 2–1 tại Hàng Đẫy ngày 29/09/2016 (tổng tỷ số 6–5 sau 2 lượt) giúp CLB Than Quảng Ninh lần đầu tiên vô địch Cúp Quốc gia.',
-    youtubeId: null,
-    oembedTitle: null,
-    channelName: null,
-    watchUrl: null,
-    missingVideoReason: 'Chưa có link video lượt về riêng cho phép nhúng công khai trên YouTube (đã đầy đủ diễn biến chi tiết trong Match Center).',
+    youtubeId: 'd9hExmGZT8s',
+    oembedTitle: 'HÀ NỘI T&T VS THAN QUẢNG NINH - CK CÚP QG 2016 | FULL',
+    channelName: 'VPF Media',
+    watchUrl: 'https://www.youtube.com/watch?v=d9hExmGZT8s',
     youtubeSearchQuery: 'Ha Noi T&T 1-2 Than Quang Ninh chung ket luot ve Cup Quoc gia 2016',
   },
   {

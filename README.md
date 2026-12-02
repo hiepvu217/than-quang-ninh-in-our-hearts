@@ -19,7 +19,7 @@ Dự án lưu trữ, số hóa và tái hiện lịch sử **CLB Bóng đá Than
 | **Trận đấu** | **363** | 6 giải đấu: V.League 1 (`185`), V.League 2 (`140`), Cúp Quốc gia (`24`), Siêu Cúp Quốc gia (`1`), AFC Cup (`7`), Giao hữu CLB (`6`) |
 | **Cầu thủ** | **175** | Bao gồm các thế hệ lịch sử `1956–2007`, đội hình Hạng Nhất `2008–2013` và toàn bộ đội hình V.League 1 `2014–2021` (`280/280` bàn thắng khớp kho trận đấu) |
 | **Huấn luyện viên** | **5 giai đoạn** | Phủ trọn `357/357` trận đấu chính thức giai đoạn `2008–2021` (Đinh Cao Nghĩa, Phan Thanh Hùng, Hoàng Thọ, Phạm Như Thuần) |
-| **Góc Khán đài** | **15 video** | 3 ca khúc truyền thống vùng Mỏ &amp; Hội CĐV + 12 video trận đấu kinh điển đã kiểm tra oEmbed YouTube HTTP 200 |
+| **Góc Khán đài** | **16 video** | 3 ca khúc truyền thống vùng Mỏ &amp; Hội CĐV + 13 video trận đấu kinh điển đã kiểm tra oEmbed YouTube HTTP 200 |
 
 ## Nguyên tắc minh bạch dữ liệu
 

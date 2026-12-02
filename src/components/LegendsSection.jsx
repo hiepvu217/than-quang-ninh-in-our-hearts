@@ -251,7 +251,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
             </h2>
             <p className="mt-2 max-w-3xl text-sm text-gray-300">
               Lưu giữ <strong className="text-[#F3D97E]">{playersData.length} cầu thủ</strong> ({domesticCount} nội binh, {foreignCount} ngoại binh — từ thế hệ 1956 đến V.League 1) và{' '}
-              <strong className="text-[#F3D97E]">{coachesData.length} giai đoạn Ban Huấn luyện</strong>. Mọi chỉ số chưa đầy đủ đều được ghi chú rõ ràng, tuyệt đối không cộng sai thành 0.
+              <strong className="text-[#F3D97E]">{coachesData.length} giai đoạn Ban Huấn luyện</strong>.
             </p>
           </div>
         </div>

@@ -73,10 +73,6 @@ export default function HomeAndTrophies({
               gồm V.League 1, V.League 2, Cúp QG, Siêu Cúp QG, AFC Cup và Giao hữu CLB.
             </p>
 
-            <blockquote className="border-l-2 border-[#D4AF37] pl-4 text-sm italic text-gray-300">
-              “{CLUB_INFO.motto}”
-            </blockquote>
-
             <div className="flex flex-wrap gap-3 pt-1">
               <button
                 type="button"

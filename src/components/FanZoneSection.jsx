@@ -5,7 +5,6 @@ import {
   Film,
   ExternalLink,
   Music,
-  Sparkles,
   FileSpreadsheet,
   Info,
 } from 'lucide-react';
@@ -114,7 +113,6 @@ export default function FanZoneSection({ onSelectMatch }) {
                   <span className="rounded-full border border-[#D4AF37]/35 bg-[#D4AF37]/10 px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#F3D97E] uppercase">
                     {song.badge}
                   </span>
-                  <span className="text-[11px] text-gray-400">{song.channelName}</span>
                 </div>
 
                 <YouTubePlayerBox youtubeId={song.youtubeId} title={song.oembedTitle || song.title} />
@@ -215,7 +213,7 @@ export default function FanZoneSection({ onSelectMatch }) {
                     <div className="flex aspect-video w-full flex-col items-center justify-center rounded-xl border border-dashed border-white/15 bg-[#121212]/90 p-4 text-center">
                       <Info className="mb-2 h-6 w-6 text-[#D4AF37]" />
                       <p className="text-xs font-medium text-gray-300">
-                        {vid.missingVideoReason || 'Chưa có video nhúng xác thực.'}
+                        {vid.missingVideoReason || 'Chưa có video nhúng khả dụng.'}
                       </p>
                     </div>
                   )}
@@ -224,12 +222,6 @@ export default function FanZoneSection({ onSelectMatch }) {
                     <h4 className="font-display text-lg font-bold text-white uppercase">
                       {vid.title}
                     </h4>
-                    {vid.channelName && (
-                      <p className="mt-0.5 flex items-center gap-1 text-[11px] text-emerald-300">
-                        <Sparkles className="h-3 w-3" />
-                        <span>Kênh: {vid.channelName}</span>
-                      </p>
-                    )}
                     <p className="mt-2 text-xs leading-relaxed text-gray-300">
                       {vid.description}
                     </p>

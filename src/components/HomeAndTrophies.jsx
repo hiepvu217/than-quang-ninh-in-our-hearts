@@ -50,6 +50,11 @@ export default function HomeAndTrophies({
 
         <div className="relative z-10 grid items-center gap-10 lg:grid-cols-[1.25fr_auto]">
           <div className="space-y-6">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-[#F3D97E] uppercase">
+              <Flame className="h-4 w-4 text-[#D4AF37]" />
+              <span>Kỷ luật và Đồng tâm – Tự hào truyền thống Vùng Mỏ</span>
+            </div>
+
             <div className="space-y-3">
               <h1 className="font-display text-4xl font-extrabold tracking-tight text-white uppercase sm:text-5xl lg:text-6xl">
                 CLB Bóng Đá{' '}

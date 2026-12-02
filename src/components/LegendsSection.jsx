@@ -251,7 +251,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
             </h2>
             <p className="mt-2 max-w-3xl text-sm text-gray-300">
               Lưu giữ <strong className="text-[#F3D97E]">{playersData.length} cầu thủ</strong> ({domesticCount} nội binh, {foreignCount} ngoại binh — từ thế hệ 1956 đến V.League 1) và{' '}
-              <strong className="text-[#F3D97E]">{coachesData.length} giai đoạn Ban Huấn luyện</strong>. Mọi chỉ số thiếu nguồn đều được ghi chú minh bạch, tuyệt đối không cộng sai thành 0.
+              <strong className="text-[#F3D97E]">{coachesData.length} giai đoạn Ban Huấn luyện</strong>. Mọi chỉ số chưa đầy đủ đều được ghi chú rõ ràng, tuyệt đối không cộng sai thành 0.
             </p>
           </div>
         </div>
@@ -429,7 +429,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
                   </span>
                 )}
               </span>
-              <span>“—” / “Chưa đủ” = chưa đủ biên bản nguồn • “+” = tổng tối thiểu từ các mùa có dữ liệu</span>
+              <span>“—” / “Chưa đủ” = chưa đủ dữ liệu chi tiết • “+” = tổng tối thiểu từ các mùa có dữ liệu</span>
             </div>
           </div>
 
@@ -830,7 +830,7 @@ export default function LegendsSection({ onFilterPlayerMatches }) {
                           <p className="truncate text-sm font-bold text-white">{p.full_name}</p>
                           <p className="text-[11px] text-gray-400">
                             {isPartial
-                              ? `Ghi nhận trên ${covA.known_rows}/${covA.total_rows} dòng có nguồn`
+                              ? `Ghi nhận trên ${covA.known_rows}/${covA.total_rows} mùa có số liệu`
                               : `${p.nationality} • Đầy đủ dữ liệu`}
                           </p>
                         </div>

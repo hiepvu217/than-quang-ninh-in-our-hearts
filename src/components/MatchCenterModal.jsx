@@ -293,7 +293,7 @@ export default function MatchCenterModal({ match, onClose }) {
               </div>
             ) : (
               <div className="rounded-xl border border-white/10 bg-[#121212]/60 p-5 text-center text-sm text-gray-400">
-                Trận đấu không ghi nhận bàn thắng hay thẻ đỏ nào trên bảng tổng hợp nguồn gốc.
+                Trận đấu không ghi nhận bàn thắng hay thẻ đỏ nào.
               </div>
             )}
           </div>

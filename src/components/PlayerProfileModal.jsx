@@ -14,7 +14,7 @@ function StatCell({ value, highlight = false, suffix = '' }) {
           ? 'font-extrabold text-[#F3D97E]'
           : 'font-semibold text-gray-200'
       }`}
-      title={isNull ? 'Chưa có nguồn xác thực cho chỉ số này' : undefined}
+      title={isNull ? 'Chưa có thống kê chi tiết cho chỉ số này' : undefined}
     >
       {formatNullableNum(value, suffix)}
     </td>
@@ -24,7 +24,7 @@ function StatCell({ value, highlight = false, suffix = '' }) {
 function formatTotalDisplay(val, cov, suffix = '') {
   const status = cov?.status || 'missing';
   if (status === 'missing') {
-    return { text: '—', sub: 'Chưa có nguồn', cls: 'text-gray-600' };
+    return { text: '—', sub: 'Chưa cập nhật', cls: 'text-gray-600' };
   }
   if (status === 'partial') {
     if (val === null || val === undefined) {
@@ -43,7 +43,7 @@ function formatTotalDisplay(val, cov, suffix = '') {
   if (status === 'career_total_only') {
     return {
       text: `${Number(val).toLocaleString('vi-VN')}${suffix}`,
-      sub: 'Tổng CLB (Wikipedia)',
+      sub: 'Tổng CLB',
       cls: 'text-emerald-300',
     };
   }
@@ -331,7 +331,7 @@ export default function PlayerProfileModal({ player, onClose, onViewPlayerMatche
               <Info className="h-4 w-4 shrink-0 text-[#D4AF37]" />
               <span>
                 Giai đoạn lịch sử trước kỷ nguyên số hóa V.League (1956–2013) chưa có bảng thống kê
-                trận đấu chi tiết theo từng mùa từ nguồn trực tuyến.
+                trận đấu chi tiết theo từng mùa.
               </span>
             </div>
           )}
@@ -341,7 +341,7 @@ export default function PlayerProfileModal({ player, onClose, onViewPlayerMatche
             <div className="rounded-xl border border-amber-500/25 bg-amber-500/5 px-4 py-3 text-xs">
               <div className="mb-1.5 flex items-center gap-1.5 font-semibold text-amber-300">
                 <AlertTriangle className="h-4 w-4 shrink-0" />
-                <span>Ghi chú các chỉ số chưa có nguồn lưu trữ (không cộng sai lệch):</span>
+                <span>Ghi chú các chỉ số chưa có dữ liệu đầy đủ (không cộng sai lệch):</span>
               </div>
               <ul className="list-disc space-y-1 pl-5 text-gray-300">
                 {player.missing_data_notes.map((n, idx) => (
